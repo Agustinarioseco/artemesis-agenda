@@ -118,8 +118,8 @@ textarea{min-height:84px;resize:vertical}
 <body>
 <div class="app"><aside class="side" id="side"></aside><main id="main"></main></div>
 <dialog id="dlg"></dialog>
-<div class="login" id="login" hidden><div class="box"><img src="/assets/logo.png" alt="Artemesis Studio"><label for="l-mail">Email</label><input id="l-mail" type="email" autocomplete="username"><label for="l-pass">Contraseña</label><input id="l-pass" type="password" autocomplete="current-password"><button class="btn" id="l-go">Entrar</button><span class="err" id="l-err"></span></div></div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<div class="login" id="login" hidden><div class="box"><img src="./img/Vector (25).png" alt="Artemesis Studio"><label for="l-mail">Email</label><input id="l-mail" type="email" autocomplete="username"><label for="l-pass">Contraseña</label><input id="l-pass" type="password" autocomplete="current-password"><button class="btn" id="l-go">Entrar</button><span class="err" id="l-err"></span></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.9/dist/umd/supabase.js"></script>
 <script>
 const ST=["Idea","Guion","Material pendiente","Diseño","Revisión","Aprobado","Programado","Publicado"];
 const SC={"Idea":"#b9b3a2","Guion":"#9c9478","Material pendiente":"#B8873B","Diseño":"#9AA172","Revisión":"#C0723B","Aprobado":"#737957","Programado":"#4a6a72","Publicado":"#24241F"};
@@ -145,7 +145,7 @@ let S;try{S=JSON.parse(localStorage.getItem(KEY))}catch(e){}
 if(!S||!S.posts)S=seed();
 function seedJobs(){const t=new Date();return [["Branding completo","vx","Branding","En curso",9],["Flyer promo de verano","vn","Flyer","Pendiente",3],["Manual de marca","jk","Manual de marca","Revisión",-1],["Kit de redes","av","Redes sociales","En curso",5],["Entrega de señalética","ca","Entrega","Pendiente",12],["Portadas de destacadas","un","Redes sociales","Entregado",-4]].map(([title,client,type,status,o],i)=>({id:"j"+i,title,client,type,status,due:iso(add(t,o)),link:"",notes:""}))}
 if(!S.jobs)S.jobs=seedJobs();
-const SB_URL="PEGAR_URL_DE_SUPABASE",SB_KEY="PEGAR_CLAVE_ANON";
+const SB_URL="https://sgeajnrpbougesurkysn.supabase.co",SB_KEY="sb_publishable_oekxeUWxXyQy0t6bD4SEGg_RdazQdhr";
 const sb=(window.supabase&&/^https:\/\//.test(SB_URL))?supabase.createClient(SB_URL,SB_KEY):null;
 let SESS=null,tmr=null,canPush=true;
 const hora=()=>new Date().toLocaleTimeString("es-AR",{hour:"2-digit",minute:"2-digit"});
