@@ -185,7 +185,7 @@ const scope=()=>U.client=="all"?"Todas las marcas":cl(U.client).name;
 
 function Side(){
  const v=view();
- $("#side").innerHTML=`<div class="brand"><img src="assets/logo.png" alt="Artemesis Studio" style="display:block;width:170px;max-width:100%"><small>Agenda</small></div>
+ $("#side").innerHTML=`<div class="brand"><img src="./img/Vector (25).png" alt="Artemesis Studio" style="display:block;width:170px;max-width:100%"><small>Agenda</small></div>
  <nav>${[["panel","Panel"],["calendario","Calendario"],["feed","Feed de Instagram"],["contenidos","Contenidos"],["trabajos","Trabajos"],["marca","Marca y recursos"]].map(([k,l])=>`<button class="${v==k?"on":""}" data-a="go" data-v="${k}">${l}</button>`).join("")}</nav>
  <h3>Marcas</h3><div class="clients"><button class="${U.client=="all"?"on":""}" data-a="cl" data-v="all">Todas<span class="n">${S.posts.filter(p=>p.status!="Publicado").length}</span></button>
  ${S.clients.map(c=>`<button class="${U.client==c.id?"on":""}" data-a="cl" data-v="${c.id}">${logo(c,20)}${esc(c.name)}<span class="n">${S.posts.filter(p=>p.client==c.id&&p.status!="Publicado").length}</span></button>`).join("")}</div>
