@@ -19,7 +19,7 @@ h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;margin:0}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
 :focus-visible{outline:2px solid var(--olive);outline-offset:2px}
-.app{display:grid;grid-template-columns:250px 1fr;min-height:100vh}
+.app{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:100vh}
 .side{background:var(--side);color:var(--sideink);padding:28px 18px;position:sticky;top:0;height:100vh;overflow:auto}
 .brand{font:400 24px/1.1 Fraunces,Georgia,serif;padding:0 10px 26px}
 .brand small{display:block;font:400 12px "Instrument Sans",sans-serif;opacity:.6;margin-top:6px}
@@ -31,7 +31,7 @@ button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
 .n{margin-left:auto;font-size:12px;opacity:.7}
 .newbtn{margin-top:22px;background:var(--olive);color:#fff!important;opacity:1!important;justify-content:center;font-weight:500}
 .newbtn:hover{background:#858c68!important}
-main{padding:40px 44px 64px;max-width:1180px;width:100%}
+main{padding:36px 32px 64px;max-width:1600px;width:100%;min-width:0}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:30px}
 h1{font-size:42px;line-height:1.1}
 .sub{color:var(--muted);margin-top:6px}
@@ -104,7 +104,46 @@ textarea{min-height:84px;resize:vertical}
 .login input{display:block;width:100%;margin:6px 0 16px;padding:10px 12px;border-radius:6px;border:1px solid #ffffff33;background:#ffffff14;color:#fff}
 .login .btn{background:var(--olive);border-color:var(--olive);color:#fff;width:100%;text-align:center}
 .login .err{display:block;margin-top:12px;color:#f0a090;font-size:13px}
+.hero{background:var(--beige);color:#24241F;border-radius:20px;padding:28px 32px;margin-bottom:16px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-end}
+.hero .sub{color:#24241Faa;margin:0}.hero h1{font-size:46px;margin:2px 0 8px}.hero h1 span{color:#24241F88}
+.hero .pill{background:#ffffffaa;border-color:#24241F33;color:#24241F}.hero .pill.on{background:#24241F;color:#E9E1D2}
+.prog{height:8px;border-radius:9px;background:#24241F22;width:280px;max-width:100%;margin:10px 0 12px}.prog i{display:block;height:100%;border-radius:9px;background:#24241F}
+.week{display:grid;grid-template-columns:repeat(7,minmax(118px,1fr));gap:10px;overflow-x:auto;padding-bottom:4px}
+.dcol{background:var(--surf);border:1px solid var(--line);border-radius:16px;padding:12px;min-height:240px;min-width:0}
+.dcol.t{border-color:var(--olive);box-shadow:inset 0 0 0 1px var(--olive)}
+.dh{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px}
+.dh b{font:400 18px Fraunces,Georgia,serif;display:block;text-transform:capitalize}.dh small{color:var(--muted);font-size:12px}
+.cnt{background:var(--bg);border-radius:99px;min-width:26px;height:26px;display:grid;place-items:center;font-size:12.5px}
+.pc{display:block;width:100%;background:var(--bg);border-radius:12px;padding:10px;margin-bottom:8px;font-size:13px;cursor:grab;border-left:4px solid}
+.pc small{display:block;color:var(--muted);margin-top:4px}
+.addb{display:block;width:100%;border:1.5px dashed var(--line);border-radius:12px;padding:8px;text-align:center;color:var(--muted);font-size:13px}.addb:hover{border-color:var(--olive);color:var(--ink)}
+.sboard{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,1fr);gap:10px;overflow-x:auto;padding-bottom:6px}
+.scol{background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:12px;min-height:130px}
+.scol h3{font:500 14px "Instrument Sans",sans-serif;display:flex;justify-content:space-between;margin-bottom:10px}
+.quote{display:block;width:100%;border:0;border-left:3px solid var(--olive);background:transparent;padding:6px 14px;margin-bottom:18px;font:italic 400 18px Fraunces,Georgia,serif;color:var(--ink)}
+.quote:focus{outline:none;background:var(--surf)}
+.flow{display:flex;height:10px;border-radius:9px;overflow:hidden;margin:0 0 14px;background:var(--line);gap:2px}.flow i{display:block;height:100%}
+.sb{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,1fr);gap:18px;overflow-x:auto;padding:8px 4px 14px}
+.sc{min-height:140px;padding:2px}
+.sc h3{font:400 20px Fraunces,Georgia,serif;display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.sc .cnt{font:500 12px "Instrument Sans",sans-serif;color:#24241F}
+.note{display:block;width:100%;color:#24241F;border-radius:16px;padding:14px 14px 12px;margin-bottom:14px;box-shadow:0 1px 0 #00000014,0 10px 18px -12px #00000066;transition:transform .15s;font-size:13px;text-align:left;cursor:grab}
+.note:hover{transform:translateY(-3px)}
+.note b{display:block;font:500 17px/1.2 Fraunces,Georgia,serif;margin-bottom:8px}.note small{display:block;opacity:.7;margin-top:4px}
+.nt{display:inline-block;background:#ffffffaa;border-radius:99px;padding:2px 9px;font-size:12px;margin:2px 4px 0 0}
+.notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px 18px;padding:6px 4px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:22px;align-items:start}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.bc{display:block;width:100%;background:var(--surf);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:.15s}
+.bc:hover{border-color:var(--olive);transform:translateY(-2px)}
+.bc .im{height:104px;background-size:cover;background-position:center;display:grid;place-items:center}
+.bc .bt{display:flex;align-items:center;gap:8px;padding:10px 12px;font-weight:500}.bc .bt small{display:block;font-weight:400;color:var(--muted);font-size:12px}
+.bc.new{display:grid;place-items:center;min-height:152px;border-style:dashed;color:var(--muted)}
+.cover{height:210px;border-radius:16px;background-size:cover;background-position:center}
+.photo{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:10px}.photo img{width:100%;border-radius:8px;display:block}
+.photo input[type=text]{width:100%;border:0;background:transparent;padding:8px 2px;font:italic 14px Fraunces,Georgia,serif;color:var(--ink)}
 @media (max-width:820px){
+.two{grid-template-columns:1fr}
 .board{grid-template-columns:1fr}
 .app{display:block}.side{position:static;height:auto;padding:16px}
 .side nav,.clients{display:flex;overflow-x:auto;gap:4px}.side nav button,.clients button{width:auto;white-space:nowrap}
@@ -118,7 +157,8 @@ textarea{min-height:84px;resize:vertical}
 <body>
 <div class="app"><aside class="side" id="side"></aside><main id="main"></main></div>
 <dialog id="dlg"></dialog>
-<div class="login" id="login" hidden><div class="box"><img src="./img/Vector (25).png" alt="Artemesis Studio"><label for="l-mail">Email</label><input id="l-mail" type="email" autocomplete="username"><label for="l-pass">Contraseña</label><input id="l-pass" type="password" autocomplete="current-password"><button class="btn" id="l-go">Entrar</button><span class="err" id="l-err"></span></div></div>
+<div class="login" id="login" hidden><div class="box"><img src="/img/Vector (25).png
+    " alt="Artemesis Studio"><label for="l-mail">Email</label><input id="l-mail" type="email" autocomplete="username"><label for="l-pass">Contraseña</label><input id="l-pass" type="password" autocomplete="current-password"><button class="btn" id="l-go">Entrar</button><span class="err" id="l-err"></span></div></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.9/dist/umd/supabase.js"></script>
 <script>
 const ST=["Idea","Guion","Material pendiente","Diseño","Revisión","Aprobado","Programado","Publicado"];
@@ -192,19 +232,36 @@ function Side(){
  <button class="newbtn" data-a="new">Nuevo contenido</button>${sb?`<div id="sync" style="margin-top:16px;padding:0 10px;font-size:12px;opacity:.65">${esc(U.sync||"")}</div><button data-a="logout" style="margin-top:6px">Cerrar sesión</button>`:""}`;
 }
 
+const wkNo=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())),n=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-n);const y=new Date(Date.UTC(t.getUTCFullYear(),0,1));return Math.ceil(((t-y)/864e5+1)/7)};
+const mes=d=>d.toLocaleDateString("es-AR",{month:"long"});
+const pcard=(p,dt)=>`<button class="pc" draggable="true" data-id="${p.id}" data-a="open" data-v="${p.id}" style="border-color:${cl(p.client).tone}"><b style="font-weight:500">${esc(p.title)}</b><small>${dt?fd(p.date,{weekday:"short",day:"numeric"})+", ":""}${p.time} ${p.format}${U.client=="all"?", "+esc(cl(p.client).name):""}</small>${dt?"":`<small><span class="st"><i style="background:${SC[p.status]}"></i>${p.status}</span></small>`}</button>`;
+const TINT={"Idea":"#E9E1D2","Guion":"#DDD0B3","Material pendiente":"#E6CFA3","Diseño":"#CBD2AE","Revisión":"#E5BFA2","Aprobado":"#B8C196","Programado":"#C2CDCB","Publicado":"#D9D5CA"};
+const dd=(x,y)=>Math.round((parse(x)-parse(y))/864e5);
+function readImg(f,max,type,cb){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{try{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);cb(c.toDataURL(type,.72))}catch(x){}};im.src=r.result};r.readAsDataURL(f)}
+const note=p=>`<button class="note" draggable="true" data-id="${p.id}" data-a="open" data-v="${p.id}" style="background:${TINT[p.status]}"><b>${esc(p.title)}</b><span class="nt">${fd(p.date,{weekday:"short",day:"numeric"})}, ${p.time}</span><span class="nt">${p.format}</span>${U.client=="all"?`<small>${esc(cl(p.client).name)}</small>`:""}</button>`;
+const avisos=()=>{const t=iso(new Date()),l=iso(add(new Date(),7));
+ return jobs().filter(j=>j.status!="Entregado"&&j.due&&j.due<=l).sort((x,y)=>x.due.localeCompare(y.due)).map(j=>{const n=dd(j.due,t),lt=n<0,col=lt?"#E5B5A0":n<=2?"#E6CFA3":"#DDD7C3",tx=lt?`Vencido hace ${-n} ${-n==1?"día":"días"}`:n==0?"Vence hoy":n==1?"Vence mañana":`Vence en ${n} días`;
+  return `<button class="note" style="background:${col}" data-a="job" data-v="${j.id}"><b>${esc(j.title)}</b><span class="nt">${tx}</span><span class="nt">${j.type}</span>${j.client?`<small>${esc(cl(j.client).name)}</small>`:""}<small>${j.status}</small></button>`}).join("")||'<div class="empty">No hay entregas vencidas ni en los próximos 7 días.</div>'};
+function Gal(){return `<div class="gal">${S.clients.map(c=>{const q=S.posts.filter(p=>p.client==c.id&&p.status!="Publicado").length;return `<button class="bc" data-a="brand" data-v="${c.id}"><div class="im" style="background-color:${c.tone};${c.cover?`background-image:url(${c.cover})`:""}">${c.cover?"":logo(c,48)}</div><div class="bt">${logo(c,24)}<span>${esc(c.name)}<small>${q} pendientes</small></span></div></button>`}).join("")}<button class="bc new" data-a="newbrand">+ Nueva marca</button></div>`}
 function Panel(){
- const P=vis(),t=iso(new Date()),l7=iso(add(new Date(),7)),n=f=>P.filter(f).length;
- const up=P.filter(p=>p.status!="Publicado"&&p.date>=t).sort(byD).slice(0,6),rv=P.filter(p=>p.status=="Revisión").sort(byD);
- const done=P.filter(p=>p.status=="Publicado").sort((a,b)=>byD(b,a)).slice(0,4);
- return `<div class="head"><div><h1>Panel</h1><div class="sub">${scope()}, ${fd(t,{weekday:"long",day:"numeric",month:"long"})}</div></div></div>
- <div class="stats"><div class="stat"><b>${n(p=>p.status!="Publicado")}</b><span>Publicaciones pendientes</span></div>
- <div class="stat"><b>${n(p=>p.status!="Publicado"&&p.date>=t&&p.date<=l7)}</b><span>Se publican en 7 días</span></div>
- <div class="stat"><b>${rv.length}</b><span>Diseños en revisión</span></div>
- <div class="stat"><b>${n(p=>p.status=="Publicado")}</b><span>Ya publicadas</span></div></div>
- ${U.client=="all"?`<h2>Marcas</h2><div class="cgrid">${S.clients.map(c=>{const q=S.posts.filter(p=>p.client==c.id);return `<button class="cc" data-a="brand" data-v="${c.id}"><h3><span style="display:inline-flex;vertical-align:middle;margin-right:10px">${logo(c,30)}</span>${esc(c.name)}</h3><dl><div><dd>${q.filter(p=>p.status!="Publicado").length}</dd>pendientes</div><div><dd>${q.filter(p=>p.status=="Revisión").length}</dd>en revisión</div><div><dd>${q.filter(p=>p.status=="Publicado").length}</dd>publicadas</div></dl></button>`}).join("")}</div>`:""}
- <h2>Avisos y entregas</h2>${Avisos()}<h2>Próximas publicaciones</h2>${up.map(row).join("")||'<div class="empty">No hay publicaciones próximas. Creá un contenido nuevo.</div>'}
- <h2>Necesitan revisión</h2>${rv.map(row).join("")||'<div class="empty">Nada esperando revisión.</div>'}
- <h2>Últimas publicadas</h2>${done.map(row).join("")||'<div class="empty">Todavía no hay publicaciones realizadas.</div>'}`;
+ const P=vis(),s=mon(U.wk||new Date()),e=add(s,6),k0=iso(s),k1=iso(e),t=iso(new Date()),H=S.home||{};
+ const W=P.filter(p=>p.date>=k0&&p.date<=k1).sort(byD),ok=["Aprobado","Programado","Publicado"];
+ const ready=W.filter(p=>ok.includes(p.status)).length,pc=W.length?Math.round(ready/W.length*100):0;
+ const rng=s.getMonth()==e.getMonth()?`${s.getDate()}-${e.getDate()} de ${mes(e)}`:`${s.getDate()} de ${mes(s)} - ${e.getDate()} de ${mes(e)}`;
+ let cols="";
+ for(let i=0;i<7;i++){const d=add(s,i),k=iso(d),D=W.filter(p=>p.date==k);
+  cols+=`<div class="dcol ${k==t?"t":""}" data-d="${k}"><div class="dh"><div><b>${d.toLocaleDateString("es-AR",{weekday:"long"})}</b><small>${d.getDate()} de ${mes(d)}</small></div><span class="cnt">${D.length}</span></div>${D.map(p=>pcard(p)).join("")}<button class="addb" data-a="new" data-d="${k}">+ Añadir</button></div>`}
+ return `<input class="quote" id="home-q" value="${esc(H.q||"")}" placeholder="Escribí tu frase de hoy" aria-label="Frase de hoy">
+ <section class="hero"><div><div class="sub">Semana ${wkNo(s)}, ${scope()}</div><h1>${rng} <span>de ${e.getFullYear()}</span></h1>
+ <div>${ready} de ${W.length} publicaciones listas</div><div class="prog"><i style="width:${pc}%"></i></div>
+ <div class="bar">${ST.filter(x=>W.some(p=>p.status==x)).map(x=>`<span class="pill">${x} ${W.filter(p=>p.status==x).length}</span>`).join("")||'<span class="sub">Semana sin contenidos</span>'}</div></div>
+ <div class="bar"><button class="pill" data-a="wnav" data-v="-1" aria-label="Semana anterior">&lt;</button><button class="pill" data-a="wnav" data-v="1" aria-label="Semana siguiente">&gt;</button><button class="pill on" data-a="wnav" data-v="0">Esta semana</button></div></section>
+ <div class="week">${cols}</div>
+ <h2>Estado de las publicaciones</h2><div class="sub" style="margin:-6px 0 12px">Arrastrá una nota a otra columna para cambiar su estado, o tocala para abrirla.</div>
+ ${W.length?`<div class="flow">${ST.filter(x=>W.some(p=>p.status==x)).map(x=>`<i title="${x}" style="flex:${W.filter(p=>p.status==x).length};background:${SC[x]}"></i>`).join("")}</div>`:""}
+ <div class="sb">${ST.map(x=>{const q=W.filter(p=>p.status==x);return `<div class="sc" data-st="${x}"><h3>${x}<span class="cnt" style="background:${TINT[x]};border-radius:99px;padding:2px 10px">${q.length}</span></h3>${q.map(note).join("")||'<div class="sub" style="font-size:13px;padding:4px">Nada acá</div>'}</div>`}).join("")}</div>
+ <h2>Avisos y entregas</h2><div class="notes">${avisos()}</div>
+ ${U.client=="all"?`<h2>Marcas</h2><div class="two">${Gal()}<aside class="photo">${H.img?`<img src="${H.img}" alt="">`:""}<label style="display:block;font-size:13px;color:var(--muted);cursor:pointer;margin:6px 2px;text-decoration:underline">${H.img?"Cambiar imagen":"Subir una imagen"}<input id="home-file" type="file" accept="image/*" hidden></label><input id="home-cap" type="text" value="${esc(H.cap||"")}" placeholder="Escribí un texto..."></aside></div>`:""}`;
 }
 
 function Cal(){
@@ -249,20 +306,24 @@ const jobs=()=>(S.jobs||[]).filter(j=>U.client=="all"||j.client==j.client&&j.cli
 const late=j=>j.due&&j.due<iso(new Date())&&j.status!="Entregado";
 const jrow=j=>`<button class="row" data-a="job" data-v="${j.id}"><span class="d" style="${late(j)?"color:#b04a3a":""}">${j.due?fd(j.due)+(late(j)?", vencido":""):"Sin fecha"}</span><span>${esc(j.title)}<small>${j.client?esc(cl(j.client).name)+", ":""}${j.type}</small></span><span class="st"><i style="background:${JC[j.status]}"></i>${j.status}</span></button>`;
 const card=j=>`<button class="job" data-a="job" data-v="${j.id}"><b style="font-weight:500">${esc(j.title)}</b><div class="tag">${j.client?esc(cl(j.client).name)+", ":""}${j.type}</div><div class="tag" style="${late(j)?"color:#b04a3a":""}">${j.due?"Entrega "+fd(j.due)+(late(j)?" (vencido)":""):"Sin fecha"}</div></button>`;
-const Avisos=()=>{const l=iso(add(new Date(),7));return jobs().filter(j=>j.status!="Entregado"&&j.due&&j.due<=l).sort((a,b)=>a.due.localeCompare(b.due)).map(jrow).join("")||'<div class="empty">No hay entregas vencidas ni en los próximos 7 días.</div>'};
 function Jobs(){
  const J=jobs().filter(j=>!U.jt||j.type==U.jt).sort((a,b)=>(a.due||"9").localeCompare(b.due||"9"));
  return `<div class="head"><div><h1>Trabajos</h1><div class="sub">${scope()}. Branding, flyers, redes y entregas en un solo lugar.</div></div><button class="btn p" data-a="newjob">Nuevo trabajo</button></div>
  <div class="bar" style="margin-bottom:18px"><button class="pill ${U.jt?"":"on"}" data-a="jt" data-v="">Todos</button>${JT.map(x=>`<button class="pill ${U.jt==x?"on":""}" data-a="jt" data-v="${x}">${x}</button>`).join("")}</div>
  <div class="board">${JS.map(s=>{const q=J.filter(j=>j.status==s);return `<div class="col"><h3>${s} <span class="sub">${q.length}</span></h3>${q.map(card).join("")||'<div class="empty" style="padding:8px 0">Vacío</div>'}</div>`}).join("")}</div>`}
 function Marca(){
- if(U.client=="all")return `<div class="head"><div><h1>Marca y recursos</h1><div class="sub">Elegí una marca para cargar su logo, manuales y enlaces.</div></div></div><div class="cgrid">${S.clients.map(c=>`<button class="cc" data-a="cl" data-v="${c.id}"><h3><span style="display:inline-flex;vertical-align:middle;margin-right:10px">${logo(c,30)}</span>${esc(c.name)}</h3></button>`).join("")}</div>`;
- const c=cl(U.client),J=(S.jobs||[]).filter(j=>j.client==c.id).sort((a,b)=>(a.due||"9").localeCompare(b.due||"9"));
- return `<div class="head"><div style="display:flex;gap:18px;align-items:center">${logo(c,84)}<div><h1>${esc(c.name)}</h1><div class="sub">Logo, manuales y trabajos de la marca.</div></div></div></div>
- <div class="fg" style="max-width:560px"><label class="w">Nombre<input id="b-name" value="${esc(c.name)}"></label><label class="w">Logo (PNG o JPG)<input id="lg-file" type="file" accept="image/*"></label>${c.logo?'<div class="w"><button class="btn" data-a="nologo">Quitar logo</button></div>':""}</div>
+ if(U.client=="all")return `<div class="head"><div><h1>Marcas</h1><div class="sub">Abrí una marca para ver su portada, recursos y trabajos, o creá una nueva.</div></div></div>${Gal()}`;
+ const c=cl(U.client),J=(S.jobs||[]).filter(j=>j.client==c.id).sort((x,y)=>(x.due||"9").localeCompare(y.due||"9"));
+ return `<div class="cover" style="background-color:${c.tone};${c.cover?`background-image:url(${c.cover})`:""}"></div>
+ <div style="display:flex;gap:18px;align-items:flex-end;margin:-42px 0 18px 24px;flex-wrap:wrap"><span style="display:inline-flex;border:4px solid var(--bg);border-radius:30%">${logo(c,84)}</span><div style="padding-bottom:6px"><h1>${esc(c.name)}</h1></div></div>
+ <div class="bar" style="margin-bottom:22px"><button class="pill" data-a="go" data-v="calendario">Calendario</button><button class="pill" data-a="go" data-v="feed">Feed</button><button class="pill" data-a="go" data-v="contenidos">Contenidos</button><button class="pill" data-a="go" data-v="trabajos">Trabajos</button></div>
+ <div class="fg" style="max-width:620px"><label>Nombre<input id="b-name" value="${esc(c.name)}"></label><label>Color de la marca<input id="b-tone" type="color" value="${c.tone}" style="height:40px;padding:2px"></label>
+ <label>Logo (PNG o JPG)<input id="lg-file" type="file" accept="image/*"></label><label>Portada<input id="cv-file" type="file" accept="image/*"></label>
+ <div class="w bar">${c.logo?'<button class="pill" data-a="nologo">Quitar logo</button>':""}${c.cover?'<button class="pill" data-a="nocover">Quitar portada</button>':""}</div></div>
  <h2>Manuales y recursos</h2>${(c.res||[]).map((r,i)=>`<div class="row" style="grid-template-columns:1fr auto"><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a><button class="pill" data-a="delres" data-v="${i}">Quitar</button></div>`).join("")||'<div class="empty">Todavía no hay recursos. Sumá el manual de marca, la carpeta de Drive o el Figma.</div>'}
- <div class="fg" style="max-width:560px;margin-top:14px"><label>Nombre<input id="r-t" placeholder="Manual de marca"></label><label>Enlace<input id="r-u" type="url" placeholder="https://..."></label></div><div class="acts"><button class="btn p" data-a="addres">Agregar recurso</button><span class="err" id="r-er"></span></div>
- <h2>Trabajos de la marca</h2>${J.map(jrow).join("")||'<div class="empty">Esta marca no tiene trabajos cargados.</div>'}`}
+ <div class="fg" style="max-width:620px;margin-top:14px"><label>Nombre<input id="r-t" placeholder="Manual de marca"></label><label>Enlace<input id="r-u" type="url" placeholder="https://..."></label></div><div class="acts"><button class="btn p" data-a="addres">Agregar recurso</button><span class="err" id="r-er"></span></div>
+ <h2>Trabajos de la marca</h2>${J.map(jrow).join("")||'<div class="empty">Esta marca no tiene trabajos cargados.</div>'}
+ <h2>Zona de peligro</h2><button class="btn d" data-a="delbrand" style="margin-left:0">Eliminar marca</button>`}
 function openJob(id){
  const n=!id,dlg=$("#dlg"),p=n?{id:"j"+Date.now().toString(36),title:"",client:U.client!="all"?U.client:"",type:"Branding",status:"Pendiente",due:"",link:"",notes:""}:{...S.jobs.find(x=>x.id==id)};
  const lk=/^https?:\/\//.test(p.link)?` <a href="${esc(p.link)}" target="_blank" rel="noopener">Abrir</a>`:"";
@@ -283,7 +344,7 @@ function openJob(id){
 }
 const V={panel:Panel,calendario:Cal,feed:Feed,contenidos:List,trabajos:Jobs,marca:Marca};
 const view=()=>{const h=location.hash.slice(1);return V[h]?h:"panel"};
-function render(){Side();$("#main").innerHTML=V[view()]()}
+function render(){Side();$("#main").innerHTML=V[view()]();if(U.focus){U.focus=0;const i=$("#b-name");if(i){i.focus();i.select()}}}
 
 function openPost(id,d){
  const n=!id;let p=n?{id:"p"+Date.now().toString(36),title:"",client:U.client!="all"?U.client:S.clients[0].id,date:d||iso(new Date()),time:"12:00",network:"Instagram",format:"Publicación",cover:"",copy:"",script:"",status:"Idea",figma:"",url:""}:{...S.posts.find(x=>x.id==id)};
@@ -317,33 +378,44 @@ document.addEventListener("click",e=>{
  if(a=="go")location.hash=v;
  else if(a=="logout"){flush().then(()=>sb.auth.signOut()).then(()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()})}
  else if(a=="cl"){U.client=v;render()}
- else if(a=="brand"){U.client=v;location.hash="feed";render()}
+ else if(a=="brand"){U.client=v;location.hash="marca";render()}
  else if(a=="open")openPost(v);
  else if(a=="new")openPost(null,t.dataset.d);
  else if(a=="mode"){U.mode=v;render()}
  else if(a=="st"){U.st=v;render()}
+ else if(a=="wnav"){const k=+v;U.wk=!k?new Date():add(U.wk||new Date(),7*k);render()}
  else if(a=="jt"){U.jt=v;render()}
  else if(a=="job")openJob(v);
  else if(a=="newjob")openJob(null);
  else if(a=="addres"){const c=S.clients.find(x=>x.id==U.client),tt=$("#r-t").value.trim(),u=$("#r-u").value.trim();if(c&&tt&&/^https?:\/\//.test(u)){(c.res=c.res||[]).push({t:tt,u});save();render()}else $("#r-er").textContent="Escribí un nombre y un enlace que empiece con https://"}
  else if(a=="delres"){const c=S.clients.find(x=>x.id==U.client);c.res.splice(+v,1);save();render()}
  else if(a=="nologo"){const c=S.clients.find(x=>x.id==U.client);delete c.logo;save();render()}
+ else if(a=="nocover"){const c=S.clients.find(x=>x.id==U.client);delete c.cover;save();render()}
+ else if(a=="newbrand"){const c={id:"c"+Date.now().toString(36),name:"Nueva marca",tone:["#737957","#8C7B5E","#4A4F3A","#A39274","#3A3A33"][S.clients.length%5]};S.clients.push(c);U.client=c.id;U.focus=1;save();location.hash="marca";render()}
+ else if(a=="delbrand"){const c=cl(U.client),np=S.posts.filter(p=>p.client==c.id).length,nj=(S.jobs||[]).filter(j=>j.client==c.id).length;
+  if(!t.dataset.s){t.dataset.s=1;t.textContent=`Confirmar: eliminar ${c.name}, ${np} contenidos y ${nj} trabajos`;return}
+  S.clients=S.clients.filter(x=>x.id!=c.id);S.posts=S.posts.filter(p=>p.client!=c.id);S.jobs=(S.jobs||[]).filter(j=>j.client!=c.id);U.client="all";save();location.hash="marca";render()}
  else if(a=="nav"){const c=U.cur,k=+v;U.cur=!k?new Date():U.mode=="week"?add(c,7*k):new Date(c.getFullYear(),c.getMonth()+k,1);render()}
 });
 let drag=null;
 document.addEventListener("dragstart",e=>{const t=e.target.closest("[data-id]");if(t){drag=t.dataset.id;e.dataTransfer.effectAllowed="move";e.dataTransfer.setData("text/plain",drag)}});
-document.addEventListener("dragover",e=>{if(drag&&e.target.closest("[data-d],.tile"))e.preventDefault()});
+document.addEventListener("dragover",e=>{if(drag&&e.target.closest("[data-d],.tile,[data-st]"))e.preventDefault()});
 document.addEventListener("drop",e=>{
  if(!drag)return;const p=S.posts.find(x=>x.id==drag);drag=null;if(!p)return;
- const tl=e.target.closest(".tile"),dy=e.target.closest("[data-d]");
+ const tl=e.target.closest(".tile"),dy=e.target.closest("[data-d]"),sc=e.target.closest("[data-st]");
  if(tl){const q=S.posts.find(x=>x.id==tl.dataset.id);if(q&&q!=p){[p.date,q.date]=[q.date,p.date];[p.time,q.time]=[q.time,p.time]}}
- else if(dy)p.date=dy.dataset.d;else return;
+ else if(dy)p.date=dy.dataset.d;else if(sc)p.status=sc.dataset.st;else return;
  e.preventDefault();save();render()});
 document.addEventListener("change",e=>{const t=e.target;
+ if(t.id=="home-q"){(S.home=S.home||{}).q=t.value;save();return}
+ if(t.id=="home-cap"){(S.home=S.home||{}).cap=t.value;save();return}
+ if(t.id=="home-file"&&t.files[0]){readImg(t.files[0],700,"image/jpeg",d=>{(S.home=S.home||{}).img=d;save();render()});return}
  if(t.id=="st-file"&&t.files[0]){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{try{const k=Math.min(1,400/Math.max(im.width,im.height)),cv=document.createElement("canvas");cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);S.studio=cv.toDataURL("image/png");save();render()}catch(x){}};im.src=r.result};r.readAsDataURL(t.files[0]);return}
  const c=S.clients.find(x=>x.id==U.client);if(!c)return;
  if(t.id=="lg-file"&&t.files[0]){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{try{const k=Math.min(1,200/Math.max(im.width,im.height)),cv=document.createElement("canvas");cv.width=Math.round(im.width*k);cv.height=Math.round(im.height*k);cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);c.logo=cv.toDataURL("image/png");save();render()}catch(x){}};im.src=r.result};r.readAsDataURL(t.files[0])}
- else if(t.id=="b-name"&&t.value.trim()){c.name=t.value.trim();save();render()}});
+ else if(t.id=="b-name"&&t.value.trim()){c.name=t.value.trim();save();render()}
+ else if(t.id=="cv-file"&&t.files[0])readImg(t.files[0],900,"image/jpeg",d=>{c.cover=d;save();render()})
+ else if(t.id=="b-tone"){c.tone=t.value;save();render()}});
 addEventListener("hashchange",render);
 start();
 </script>
