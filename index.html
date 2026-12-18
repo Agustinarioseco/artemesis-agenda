@@ -5,7 +5,7 @@
 <title>Artemesis Agenda</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="./img/Vector (24).png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="/img/flaticon.png">
+<link rel="apple-touch-icon" href="./img/flaticon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -29,8 +29,9 @@ button{cursor:pointer;background:none;border:0;padding:0;text-align:left}
 .side h3{font:500 13px "Instrument Sans",sans-serif;opacity:.55;padding:22px 10px 6px}
 .sw{width:10px;height:10px;border-radius:50%;flex:none;border:1px solid #ffffff55}
 .n{margin-left:auto;font-size:12px;opacity:.7}
-.newbtn{margin-top:22px;background:var(--olive);color:#fff!important;opacity:1!important;justify-content:center;font-weight:500}
-.newbtn:hover{background:#858c68!important}
+.side>button{display:flex;align-items:center;width:100%;padding:8px 10px;border-radius:6px;color:inherit;opacity:.78}
+.newbtn{margin-top:22px}
+
 main{padding:36px 32px 64px;max-width:1600px;width:100%;min-width:0}
 .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:30px}
 h1{font-size:42px;line-height:1.1}
@@ -132,6 +133,8 @@ textarea{min-height:84px;resize:vertical}
 .gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}.gi{position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;background:#ffffff88}.gi img{width:100%;height:100%;object-fit:cover}.gg.ct .gi img{object-fit:contain;padding:10px}
 .gi button{position:absolute;top:4px;right:4px;background:#ffffffcc;border-radius:99px;width:22px;height:22px;text-align:center;padding:0;color:#24241F}
 .dash{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}
+.bh{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}
+.fcard.bh{background:#24241F;border-color:#24241F;color:#E9E1D2}.fcard.bh .sub,.fcard.bh label{color:#E9E1D2cc}.fcard.bh .fg input{background:#E9E1D2;color:#24241F;border-color:transparent}.fcard.bh .fg input::placeholder{color:#24241F88}.bhl{display:flex;gap:18px;align-items:center}.bhf{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
 .dmain{min-width:0}.dside{display:grid;gap:16px;min-width:0}
 .gr{font-size:40px;margin-bottom:4px}.gr+.sub{margin-bottom:20px}
 #home-name{outline:none;border-bottom:2px dashed transparent}#home-name:hover,#home-name:focus{border-bottom-color:var(--olive)}
@@ -142,13 +145,13 @@ textarea{min-height:84px;resize:vertical}
 .addb{padding:6px;font-size:12px}
 .lday{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:16px;margin:18px 0}
 .li{display:grid;grid-template-columns:38px 1fr auto;gap:10px;align-items:center;width:100%;padding:10px 12px;border-radius:18px;margin-bottom:8px;background:var(--beige);color:#24241F}
-.li.on{background:#F2D4D8}.li b{display:block;font-weight:500;font-size:14px}.li small{opacity:.65;display:block}
+.li.on{box-shadow:0 0 0 2px #24241F}.li b{display:block;font-weight:500;font-size:14px}.li small{opacity:.65;display:block}
 .ic{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font:500 14px Fraunces,Georgia,serif}.tm{font-size:12px;background:#ffffffaa;border-radius:99px;padding:3px 10px}
 .dp{border-radius:22px;padding:20px;color:#24241F;min-height:200px}.dp h3{font:400 24px/1.15 Fraunces,Georgia,serif;margin-bottom:6px}
 .dk{display:grid;grid-template-columns:70px 1fr;gap:8px;font-size:13px;margin-top:12px}.dk span{color:#24241F99}
 .mh{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .mg{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}.mg span{font-size:11px;color:var(--muted);padding:4px 0}
-.mc{position:relative;padding:7px 0;border-radius:99px;font-size:13px;text-align:center}.mc.o{opacity:.4}.mc.t{background:#F2D4D8;color:#24241F}.mc.s{outline:2px solid var(--olive)}
+.mc{position:relative;padding:7px 0;border-radius:99px;font-size:13px;text-align:center}.mc.o{opacity:.4}.mc.t{background:#EDBBD9;color:#24241F}.mc.s{outline:2px solid var(--olive)}
 .mc i{position:absolute;left:50%;bottom:2px;width:4px;height:4px;border-radius:50%;background:var(--olive);transform:translateX(-50%)}
 .tl{max-height:380px;overflow:auto}.tr{display:grid;grid-template-columns:56px 1fr;gap:8px;margin-bottom:10px;align-items:start}.td{font-size:12px;color:var(--muted);padding-top:10px}
 .tn{display:block;width:100%;border-radius:14px;padding:10px 12px;font-size:13px;color:#24241F;text-align:left}.tn b{display:block;font:500 15px/1.2 Fraunces,Georgia,serif}.tn small{opacity:.7;display:block;margin-top:3px}
@@ -190,7 +193,7 @@ textarea{min-height:84px;resize:vertical}
 .photo{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:10px}.photo img{width:100%;border-radius:8px;display:block}
 .photo input[type=text]{width:100%;border:0;background:transparent;padding:8px 2px;font:italic 14px Fraunces,Georgia,serif;color:var(--ink)}
 @media (max-width:820px){
-.two{grid-template-columns:1fr}.f1,.f2{grid-template-columns:1fr}.week{grid-template-columns:repeat(7,minmax(130px,1fr));overflow-x:auto}.gr{font-size:30px}.kr,.kr.e{grid-template-columns:1fr}
+.two{grid-template-columns:1fr}.f1,.f2{grid-template-columns:1fr}.week{grid-template-columns:repeat(7,minmax(130px,1fr));overflow-x:auto}.gr{font-size:30px}.bh{grid-template-columns:1fr}.kr,.kr.e{grid-template-columns:1fr}
 .board{grid-template-columns:1fr}
 .app{display:block}.side{position:static;height:auto;padding:16px}
 .side nav,.clients{display:flex;overflow-x:auto;gap:4px}.side nav button,.clients button{width:auto;white-space:nowrap}
@@ -204,7 +207,7 @@ textarea{min-height:84px;resize:vertical}
 <body>
 <div class="app"><aside class="side" id="side"></aside><main id="main"></main></div>
 <dialog id="dlg"></dialog>
-<div class="login" id="login" hidden><div class="box"><img src="/img/logotipo.png" alt="Artemesis Studio"><label for="l-mail">Email</label><input id="l-mail" type="email" autocomplete="username"><label for="l-pass">Contraseña</label><input id="l-pass" type="password" autocomplete="current-password"><button class="btn" id="l-go">Entrar</button><span class="err" id="l-err"></span></div></div>
+<div class="login" id="login" hidden><div class="box"><img src="./img/logotipo.png" alt="Artemesis Studio"><label for="l-mail">Email</label><input id="l-mail" type="email" autocomplete="username"><label for="l-pass">Contraseña</label><input id="l-pass" type="password" autocomplete="current-password"><button class="btn" id="l-go">Entrar</button><span class="err" id="l-err"></span></div></div>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.110.9/dist/umd/supabase.js"></script>
 <script>
 const ST=["Idea","Diseño","Programado","Publicado"];
@@ -261,7 +264,7 @@ async function start(){if(!sb){render();return}
  await boot()}
 document.addEventListener("visibilitychange",()=>{if(sb&&SESS&&document.visibilityState=="visible"&&!tmr&&!$("#dlg").open)pull().then(ok=>ok&&render())});
 const U={client:"all",mode:"month",cur:new Date(),st:""};
-const cl=id=>S.clients.find(c=>c.id==id)||{name:"Sin marca",tone:"#888"};
+const cl=id=>S.clients.find(c=>c.id==id)||{name:"Sin cliente",tone:"#888"};
 const fg=h=>{const n=parseInt(h.slice(1),16);return .299*(n>>16)+.587*(n>>8&255)+.114*(n&255)>150?"#24241F":"#F6F2E9"};
 const logo=(c,z)=>c.logo?`<img class="lg" src="${c.logo}" alt="" style="width:${z}px;height:${z}px;background:#E9E1D2;object-fit:contain">`:`<span class="lg" style="width:${z}px;height:${z}px;background:${c.tone};color:${fg(c.tone)};font-size:${Math.round(z*.5)}px">${esc(c.name[0])}</span>`;
 const vis=()=>S.posts.filter(p=>U.client=="all"||p.client==U.client);
@@ -269,13 +272,13 @@ const byD=(a,b)=>(a.date+a.time).localeCompare(b.date+b.time);
 const stc=p=>`<span class="st"><i style="background:${SC[p.status]}"></i>${p.status}</span>`;
 const cover=p=>p.cover?`<img src="${p.cover}" alt="">`:`<div class="ph" style="background:${cl(p.client).tone};color:${fg(cl(p.client).tone)}">${esc(p.title)}</div>`;
 const row=p=>`<button class="row" data-a="open" data-v="${p.id}"><span class="d">${fd(p.date)}, ${p.time}</span><span>${esc(p.title)}<small>${U.client=="all"?esc(cl(p.client).name)+", ":""}${p.format}</small></span>${stc(p)}</button>`;
-const scope=()=>U.client=="all"?"Todas las marcas":cl(U.client).name;
+const scope=()=>U.client=="all"?"Todos los clientes":cl(U.client).name;
 
 function Side(){
  const v=view();
- $("#side").innerHTML=`<div class="brand"><img src="img/logotipo.png" alt="Artemesis Studio" style="display:block;width:170px;max-width:100%"><small>Agenda</small></div>
- <nav>${[["panel","Panel"],["calendario","Calendario"],["feed","Feed de Instagram"],["contenidos","Contenidos"],["trabajos","Clientes y trabajos"],["finanzas","Finanzas"],["marca","Marca y recursos"]].map(([k,l])=>`<button class="${v==k?"on":""}" data-a="go" data-v="${k}">${l}</button>`).join("")}</nav>
- <h3>Marcas</h3><div class="clients"><button class="${U.client=="all"?"on":""}" data-a="cl" data-v="all">Todas<span class="n">${S.posts.filter(p=>p.status!="Publicado").length}</span></button>
+ $("#side").innerHTML=`<div class="brand"><img src="./img/logotipo.png" alt="Artemesis Studio" style="display:block;width:170px;max-width:100%"><small>Agenda</small></div>
+ <nav>${[["panel","Panel"],["calendario","Calendario"],["feed","Feed de Instagram"],["trabajos","Trabajos"],["finanzas","Finanzas"]].map(([k,l])=>`<button class="${v==k?"on":""}" data-a="go" data-v="${k}">${l}</button>`).join("")}</nav>
+ <h3>Clientes</h3><div class="clients"><button class="${U.client=="all"?"on":""}" data-a="cl" data-v="all">Todas<span class="n">${S.posts.filter(p=>p.status!="Publicado").length}</span></button>
  ${S.clients.map(c=>`<button class="${U.client==c.id?"on":""}" data-a="cl" data-v="${c.id}">${logo(c,20)}${esc(c.name)}<span class="n">${S.posts.filter(p=>p.client==c.id&&p.status!="Publicado").length}</span></button>`).join("")}</div>
  <button class="newbtn" data-a="new">Nuevo contenido</button>${sb?`<div id="sync" style="margin-top:16px;padding:0 10px;font-size:12px;opacity:.65">${esc(U.sync||"")}</div><button data-a="logout" style="margin-top:6px">Cerrar sesión</button>`:""}`;
 }
@@ -284,18 +287,18 @@ const wkNo=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate(
 const mes=d=>d.toLocaleDateString("es-AR",{month:"long"});
 const sel=p=>`<select class="ss" data-sid="${p.id}" aria-label="Estado">${ST.map(x=>`<option ${x==p.status?"selected":""}>${x}</option>`).join("")}</select>`;
 const pcard=p=>`<div class="pc" role="button" tabindex="0" draggable="true" data-id="${p.id}" data-a="open" data-v="${p.id}" style="border-color:${cl(p.client).tone}"><b style="font-weight:500">${esc(p.title)}</b><small>${p.time} ${p.format}${U.client=="all"?", "+esc(cl(p.client).name):""}</small>${sel(p)}</div>`;
-const TINT={"Idea":"#E9E1D2","Guion":"#DDD0B3","Material pendiente":"#E6CFA3","Diseño":"#CBD2AE","Revisión":"#E5BFA2","Aprobado":"#B8C196","Programado":"#C2CDCB","Publicado":"#D9D5CA"};
+const TINT={"Idea":"#F2D879","Diseño":"#BAC9EA","Programado":"#CBD2AD","Publicado":"#EDBBD9"};
 const dd=(x,y)=>Math.round((parse(x)-parse(y))/864e5);
 function readImg(f,max,type,cb){const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{try{const k=Math.min(1,max/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext("2d").drawImage(im,0,0,c.width,c.height);cb(c.toDataURL(type,.72))}catch(x){}};im.src=r.result};r.readAsDataURL(f)}
 const note=p=>`<div class="note" role="button" tabindex="0" draggable="true" data-id="${p.id}" data-a="open" data-v="${p.id}" style="background:${TINT[p.status]}"><b>${esc(p.title)}</b><span class="nt">${fd(p.date,{weekday:"short",day:"numeric"})}, ${p.time}</span><span class="nt">${p.format}</span>${U.client=="all"?`<small>${esc(cl(p.client).name)}</small>`:""}${sel(p)}</div>`;
 const avisos=()=>{const t=iso(new Date()),l=iso(add(new Date(),7));
- return jobs().filter(j=>j.status!="Entregado"&&j.due&&j.due<=l).sort((x,y)=>x.due.localeCompare(y.due)).map(j=>{const n=dd(j.due,t),lt=n<0,col=lt?"#E5B5A0":n<=2?"#E6CFA3":"#DDD7C3",tx=lt?`Vencido hace ${-n} ${-n==1?"día":"días"}`:n==0?"Vence hoy":n==1?"Vence mañana":`Vence en ${n} días`;
+ return jobs().filter(j=>j.status!="Entregado"&&j.due&&j.due<=l).sort((x,y)=>x.due.localeCompare(y.due)).map(j=>{const n=dd(j.due,t),lt=n<0,col=lt?"#EDBBD9":n<=2?"#F2D879":"#CBD2AD",tx=lt?`Vencido hace ${-n} ${-n==1?"día":"días"}`:n==0?"Vence hoy":n==1?"Vence mañana":`Vence en ${n} días`;
   return `<button class="note" style="background:${col}" data-a="job" data-v="${j.id}"><b>${esc(j.title)}</b><span class="nt">${tx}</span><span class="nt">${j.type}</span>${j.client?`<small>${esc(cl(j.client).name)}</small>`:""}<small>${j.status}</small></button>`}).join("")||'<div class="empty">No hay entregas vencidas ni en los próximos 7 días.</div>'};
-function Gal(act,nn){return `<div class="gal">${S.clients.map(c=>{const q=S.posts.filter(p=>p.client==c.id&&p.status!="Publicado").length;return `<button class="bc" data-a="${act||"brand"}" data-v="${c.id}"><div class="im" style="background-color:${c.tone};${c.cover?`background-image:url(${c.cover})`:""}">${c.cover?"":logo(c,48)}</div><div class="bt">${logo(c,24)}<span>${esc(c.name)}<small>${q} pendientes</small></span></div></button>`}).join("")}${nn?"":'<button class="bc new" data-a="newbrand">+ Nueva marca</button>'}</div>`}
+function Gal(act,nn){return `<div class="gal">${S.clients.map(c=>{const q=S.posts.filter(p=>p.client==c.id&&p.status!="Publicado").length;return `<button class="bc" data-a="${act||"brand"}" data-v="${c.id}"><div class="im" style="background-color:${c.tone};${c.cover?`background-image:url(${c.cover})`:""}">${c.cover?"":logo(c,48)}</div><div class="bt">${logo(c,24)}<span>${esc(c.name)}<small>${q} pendientes</small></span></div></button>`}).join("")}${nn?"":'<button class="bc new" data-a="newbrand">+ Nuevo cliente</button>'}</div>`}
 function TL(only){const t=iso(new Date()),lim=iso(add(new Date(),14)),F=FIN(),L=[];
- jobs().filter(j=>j.status!="Entregado"&&j.due&&j.due<=lim).forEach(j=>{const n=dd(j.due,t);L.push({d:j.due,a:"job",v:j.id,col:n<0?"#E5B5A0":n<=2?"#E6CFA3":"#DDD7C3",b:j.title,c:[j.type,j.client?cl(j.client).name:""]})});
- (only?[]:F.plans.filter(mine)).forEach(pl=>{const d=iso(revDue(pl));if(d<=lim)L.push({d,a:"plan",v:pl.id,col:"#F2D4D8",b:"Revisar valor: "+pl.name,c:[cl(pl.client).name,money(planAmt(pl,mk(new Date())))]})});
- (only?[]:F.items.filter(mine)).forEach(it=>it.cuotas.forEach((c,i)=>{if(!c.paid&&c.due<t)L.push({d:c.due,a:"item",v:it.id,col:"#E5B5A0",b:"Cobro vencido: "+it.title,c:[money(c.amount),"Cuota "+(i+1)+" de "+it.cuotas.length]})}));
+ jobs().filter(j=>j.status!="Entregado"&&j.due&&j.due<=lim).forEach(j=>{const n=dd(j.due,t);L.push({d:j.due,a:"job",v:j.id,col:n<0?"#EDBBD9":n<=2?"#F2D879":"#CBD2AD",b:j.title,c:[j.type,j.client?cl(j.client).name:""]})});
+ (only?[]:F.plans.filter(mine)).forEach(pl=>{const d=iso(revDue(pl));if(d<=lim)L.push({d,a:"plan",v:pl.id,col:"#EDBBD9",b:"Revisar valor: "+pl.name,c:[cl(pl.client).name,money(planAmt(pl,mk(new Date())))]})});
+ (only?[]:F.items.filter(mine)).forEach(it=>it.cuotas.forEach((c,i)=>{if(!c.paid&&c.due<t)L.push({d:c.due,a:"item",v:it.id,col:"#EDBBD9",b:"Cobro vencido: "+it.title,c:[money(c.amount),"Cuota "+(i+1)+" de "+it.cuotas.length]})}));
  L.sort((x,y)=>x.d.localeCompare(y.d));
  const lb=d=>{const n=dd(d,t);return n<0?"Venció":n==0?"Hoy":n==1?"Mañana":fd(d,{weekday:"short",day:"numeric"})};
  return{n:L.length,html:L.map(x=>`<div class="tr"><span class="td">${lb(x.d)}</span><button class="tn" style="background:${x.col}" data-a="${x.a}" data-v="${x.v}"><b>${esc(x.b)}</b><small>${x.c.filter(Boolean).map(esc).join(", ")}</small></button></div>`).join("")||'<div class="empty">No hay avisos ni entregas próximas.</div>'}}
@@ -311,9 +314,17 @@ function dp(x){if(!x)return `<div class="dp" style="background:var(--beige)"><h3
  ${o.copy?`<div class="dk"><span>Copy</span><div>${esc(o.copy.slice(0,260))}${o.copy.length>260?"...":""}</div></div>`:""}${o.script?`<div class="dk"><span>Guion</span><div>${esc(o.script.slice(0,260))}${o.script.length>260?"...":""}</div></div>`:""}
  ${o.figma||o.url?`<div class="dk"><span>Enlaces</span><div>${lk(o.figma,"Figma")}${lk(o.url,"Publicación")}</div></div>`:""}
  <button class="btn" data-a="open" data-v="${o.id}" style="margin-top:16px;border-color:#24241F;color:#24241F">Abrir ficha completa</button></div>`;
- return `<div class="dp" style="background:#F2D4D8"><div><h3>${esc(o.title)}</h3>${br}</div><div style="margin:12px 0 8px"><span class="nt">${o.type}</span><span class="nt">${o.status}</span><span class="nt">Entrega ${fd(o.due,{weekday:"short",day:"numeric",month:"short"})}</span></div>
+ return `<div class="dp" style="background:${JTINT[o.status]}"><div><h3>${esc(o.title)}</h3>${br}</div><div style="margin:12px 0 8px"><span class="nt">${o.type}</span><span class="nt">${o.status}</span><span class="nt">Entrega ${fd(o.due,{weekday:"short",day:"numeric",month:"short"})}</span></div>
  ${o.notes?`<div class="dk"><span>Notas</span><div>${esc(o.notes.slice(0,260))}</div></div>`:""}${o.link?`<div class="dk"><span>Enlace</span><div>${lk(o.link,"Abrir")}</div></div>`:""}
  <button class="btn" data-a="job" data-v="${o.id}" style="margin-top:16px;border-color:#24241F;color:#24241F">Abrir ficha completa</button></div>`}
+function BrandFoot(c){return `<h2>Enlaces del cliente</h2><div class="sub" style="margin:-6px 0 10px">Figma, Drive o el manual de marca, para abrirlos sin salir de la agenda.</div>${(c.res||[]).map((r,i)=>`<div class="row" style="grid-template-columns:1fr auto"><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a><button class="pill" data-a="delres" data-v="${i}">Quitar</button></div>`).join("")||'<div class="empty">Todavía no hay enlaces. Sumá la carpeta de Drive o el archivo de Figma.</div>'}
+ <div class="fg" style="max-width:620px;margin-top:14px"><label>Nombre<input id="r-t" placeholder="Figma, Drive..."></label><label>Enlace<input id="r-u" type="url" placeholder="https://..."></label></div><div class="acts"><button class="btn p" data-a="addres">Agregar enlace</button><span class="err" id="r-er"></span></div>
+ <h2>Eliminar cliente</h2><button class="btn d" data-a="delbrand" style="margin-left:0">Eliminar ficha</button>`}
+function BrandHead(c){
+ const inf=(k,l,ph)=>`<label>${l}<input data-bf="${k}" value="${esc(c[k]||"")}" placeholder="${ph}"></label>`;
+ return `<div style="position:relative;margin:4px 0 12px"><div class="cover" style="height:170px;background-color:${c.tone};${c.cover?`background-image:url(${c.cover})`:""}"></div><div class="bar" style="position:absolute;right:12px;bottom:12px"><label class="pill" style="cursor:pointer">Cambiar portada<input id="cv-file" type="file" accept="image/*" hidden></label>${c.cover?'<button class="pill" data-a="nocover">Quitar</button>':""}</div></div>
+ <div class="fcard bh" style="margin-bottom:16px"><div class="bhl">${logo(c,84)}<div><div class="sub" style="font-size:12px">Color de marca</div><label style="display:flex;gap:8px;align-items:center"><input id="b-tone" type="color" value="${c.tone}" style="width:44px;height:32px;padding:0;border:0;background:none"><span style="font-size:13px">${c.tone.toUpperCase()}</span></label></div></div>
+ <div class="fg bhf"><label>Nombre<input id="b-name" value="${esc(c.name)}"></label>${inf("email","Correo","hola@marca.com")}${inf("phone","Celular","299 000 0000")}${inf("field","Rubro","Estética, neumáticos...")}${inf("city","Localidad","Neuquén")}${inf("work","Tipo de trabajo","Redes, branding, web...")}</div></div>`}
 function Panel(){
  const P=vis(),s=mon(U.wk||new Date()),e=add(s,6),k0=iso(s),k1=iso(e),t=iso(new Date()),H=S.home||{},sd=U.day||t;
  const W=P.filter(p=>p.date>=k0&&p.date<=k1).sort(byD),ok=["Programado","Publicado"];
@@ -324,20 +335,19 @@ function Panel(){
   cols+=`<div class="dcol ${k==t?"t":""} ${k==sd?"sl":""}" data-d="${k}"><div class="dh" data-a="day" data-v="${k}"><div><b>${d.toLocaleDateString("es-AR",{weekday:"long"})}</b><small>${d.getDate()} de ${mes(d)}</small></div><span class="cnt">${D.length}</span></div>${D.map(p=>pcard(p)).join("")}<button class="addb" data-a="new" data-d="${k}">+ Añadir</button></div>`}
  const hr=new Date().getHours(),gr=hr<12?"Buenos días":hr<20?"Buenas tardes":"Buenas noches",L=TL(),np=P.filter(p=>p.date==t).length;
  const items=dayItems(sd),cur=items.find(x=>x.k==U.sel)||items[0];
- const lst=items.map(x=>{const o=x.o,po=x.kind=="post";return `<button class="li ${cur&&cur.k==x.k?"on":""}" data-a="sel" data-v="${x.k}"><span class="ic" style="background:${po?cl(o.client).tone:"#E6CFA3"};color:${po?fg(cl(o.client).tone):"#24241F"}">${po?o.format[0]:"E"}</span><span><b>${esc(o.title)}</b><small>${o.client?esc(cl(o.client).name)+", ":""}${po?o.format:o.type}</small></span><span class="tm">${po?o.time:"Entrega"}</span></button>`}).join("")||'<div class="empty">Nada para este día.</div>';
- return `<div class="dash"><div class="dmain">
- <h1 class="gr">${gr}, <span id="home-name" contenteditable="true" spellcheck="false" data-ph="tu nombre">${esc(H.name||"")}</span></h1>
+ const lst=items.map(x=>{const o=x.o,po=x.kind=="post";return `<button class="li ${cur&&cur.k==x.k?"on":""}" data-a="sel" data-v="${x.k}" style="background:${po?TINT[o.status]:JTINT[o.status]}"><span class="ic" style="background:${po?cl(o.client).tone:"#F2D879"};color:${po?fg(cl(o.client).tone):"#24241F"}">${po?o.format[0]:"E"}</span><span><b>${esc(o.title)}</b><small>${o.client?esc(cl(o.client).name)+", ":""}${po?o.format:o.type}</small></span><span class="tm">${po?o.time:"Entrega"}</span></button>`}).join("")||'<div class="empty">Nada para este día.</div>';
+ return `<h1 class="gr">${gr}, <span id="home-name" contenteditable="true" spellcheck="false" data-ph="tu nombre">${esc(H.name||"")}</span></h1>
  <div class="sub">Hoy tenés ${np} ${np==1?"publicación":"publicaciones"} y ${L.n} ${L.n==1?"aviso":"avisos"}. ${scope()}.</div>
+ <div class="dash"><div class="dmain">
+ ${U.client!="all"?BrandHead(cl(U.client)):""}
  <section class="hero"><div><div class="sub">Semana ${wkNo(s)}</div><h1>${rng} <span>de ${e.getFullYear()}</span></h1>
  <div>${ready} de ${W.length} publicaciones listas</div><div class="prog"><i style="width:${pc}%"></i></div>
  <div class="bar">${ST.filter(x=>W.some(p=>p.status==x)).map(x=>`<span class="pill">${x} ${W.filter(p=>p.status==x).length}</span>`).join("")||'<span class="sub">Semana sin contenidos</span>'}</div></div>
  <div class="bar"><button class="pill" data-a="wnav" data-v="-1" aria-label="Semana anterior">&lt;</button><button class="pill" data-a="wnav" data-v="1" aria-label="Semana siguiente">&gt;</button><button class="pill on" data-a="wnav" data-v="0">Esta semana</button></div></section>
  <div class="week">${cols}</div>
  <div class="lday"><div><h2 style="margin:0 0 12px;display:flex;justify-content:space-between;align-items:center;gap:8px">Lista del día<span class="bar" style="font:400 13px 'Instrument Sans',sans-serif"><span class="sub" style="text-transform:capitalize">${fd(sd,{weekday:"long",day:"numeric",month:"short"})}</span>${sd!=t?'<button class="pill" data-a="day" data-v="'+t+'">Hoy</button>':""}</span></h2>${lst}</div><div><h2 style="margin:0 0 12px">Vista en detalle</h2>${dp(cur)}</div></div>
- <h2>Estado de las publicaciones</h2><div class="sub" style="margin:-6px 0 12px">Cambiá el estado con el selector de cada nota, o arrastrala a otra columna.</div>
- ${W.length?`<div class="flow">${ST.filter(x=>W.some(p=>p.status==x)).map(x=>`<i title="${x}" style="flex:${W.filter(p=>p.status==x).length};background:${SC[x]}"></i>`).join("")}</div>`:""}
- <div class="sb">${ST.map(x=>{const q=W.filter(p=>p.status==x);return `<div class="sc" data-st="${x}"><h3>${x}<span class="cnt" style="background:${TINT[x]};border-radius:99px;padding:2px 10px">${q.length}</span></h3>${q.map(note).join("")||'<div class="sub" style="font-size:13px;padding:4px">Nada acá</div>'}</div>`}).join("")}</div>
- ${U.client=="all"?`<h2>Marcas</h2>${Gal()}`:""}
+${U.client=="all"?`<h2>Clientes</h2>${Gal()}`:""}
+ ${U.client!="all"?BrandFoot(cl(U.client)):""}
  </div><aside class="dside">${MiniCal(sd)}
  <div class="fcard"><h3>Avisos y entregas<button class="pill" data-a="go" data-v="trabajos" style="font:400 12px 'Instrument Sans',sans-serif">Ver trabajos</button></h3><div class="tl">${L.html}</div></div>
  <aside class="photo">${H.img?`<img src="${H.img}" alt="">`:""}<label style="display:block;font-size:13px;color:var(--muted);cursor:pointer;margin:6px 2px;text-decoration:underline">${H.img?"Cambiar imagen":"Subir una imagen"}<input id="home-file" type="file" accept="image/*" hidden></label><input id="home-cap" type="text" value="${esc(H.cap||"")}" placeholder="Escribí un texto..."></aside></aside></div>`;
@@ -359,7 +369,7 @@ function Cal(){
 }
 
 function Feed(){
- if(U.client=="all")return `<div class="head"><div><h1>Feed de Instagram</h1><div class="sub">Elegí una marca para ver cómo queda su perfil.</div></div></div>${Gal("cl",1)}`;
+ if(U.client=="all")return `<div class="head"><div><h1>Feed de Instagram</h1><div class="sub">Elegí un cliente para ver cómo queda su perfil.</div></div></div>${Gal("cl",1)}`;
  const c=cl(U.client),L=S.posts.filter(p=>p.client==c.id&&p.network=="Instagram"&&p.format!="Historia").sort((a,b)=>byD(b,a));
  const W=[];let run=1;
  L.forEach((p,i)=>{run=i&&L[i-1].format==p.format?run+1:1;if(run==3)W.push(`Tres ${p.format.toLowerCase()}s seguidos cerca de “${esc(p.title)}”. Conviene alternar formatos.`)});
@@ -368,7 +378,7 @@ function Feed(){
  const pl=L.filter(p=>p.status!="Publicado").length;
  return `<div class="head"><div><h1>Feed de ${esc(c.name)}</h1><div class="sub">Lo más reciente arriba a la izquierda. Arrastrá una portada sobre otra para intercambiar sus fechas.</div></div></div>
  <div class="fw"><div><div class="profile">${logo(c,72)}<div><h3 style="font-size:24px">${esc(c.name)}</h3><div class="sub">${L.length-pl} publicadas, ${pl} planificadas</div></div></div>
- <div class="grid">${L.map(p=>`<button class="tile ${p.status=="Publicado"?"":"plan"}" draggable="true" data-id="${p.id}" data-a="open" data-v="${p.id}">${cover(p)}<span class="tg">${p.format}${p.status=="Publicado"?"":", "+fd(p.date,{day:"numeric",month:"short"})}</span></button>`).join("")||'<div class="empty">Esta marca no tiene publicaciones de Instagram.</div>'}</div></div>
+ <div class="grid">${L.map(p=>`<button class="tile ${p.status=="Publicado"?"":"plan"}" draggable="true" data-id="${p.id}" data-a="open" data-v="${p.id}">${cover(p)}<span class="tg">${p.format}${p.status=="Publicado"?"":", "+fd(p.date,{day:"numeric",month:"short"})}</span></button>`).join("")||'<div class="empty">Este cliente no tiene publicaciones de Instagram.</div>'}</div></div>
  <div><h2 style="margin-top:0">Coherencia visual</h2>${W.map(w=>`<div class="warn">${w}</div>`).join("")||'<div class="warn ok">El orden se ve variado y no hay alertas.</div>'}<div class="sub">Las portadas con borde punteado son planificadas; las demás ya están publicadas.</div></div></div>`;
 }
 
@@ -387,16 +397,16 @@ const jrow=j=>`<button class="row" data-a="job" data-v="${j.id}"><span class="d"
 const card=j=>`<button class="job" data-a="job" data-v="${j.id}"><b style="font-weight:500">${esc(j.title)}</b><div class="tag">${j.client?esc(cl(j.client).name)+", ":""}${j.type}</div><div class="tag" style="${late(j)?"color:#b04a3a":""}">${j.due?"Entrega "+fd(j.due)+(late(j)?" (vencido)":""):"Sin fecha"}</div></button>`;
 const TPL={"Branding":["Briefing","Moodboard","Propuesta","Ajustes","Entrega del manual"],"Web":["Estructura","Diseño","Desarrollo","Revisión","Publicación"],"Obra de interiores":["Relevamiento","Planos","Renders","Presupuesto","Ejecución","Entrega"],"Redes sociales":["Estrategia","Calendario del mes","Diseño","Publicación","Informe"],"Flyer":["Idea","Diseño","Ajustes","Entrega"],"Manual de marca":["Contenido","Maquetación","Revisión","Entrega"],"Entrega":["Preparar archivos","Enviar"],"Otro":[]};
 const prog=j=>{if(j.status=="Entregado")return 100;const s=j.steps||[];return s.length?Math.round(s.filter(x=>x.done).length/s.length*100):({"Pendiente":0,"En curso":50,"Revisión":80})[j.status]||0};
-const JTINT={"Pendiente":"#E9E1D2","En curso":"#CBD2AE","Revisión":"#E5BFA2","Entregado":"#D9D5CA"};
+const JTINT={"Pendiente":"#F2D879","En curso":"#BAC9EA","Revisión":"#EDBBD9","Entregado":"#CBD2AD"};
 const jsel=j=>`<select class="ss" data-jid="${j.id}" aria-label="Estado">${JS.map(x=>`<option ${x==j.status?"selected":""}>${x}</option>`).join("")}</select>`;
-const jnote=j=>{const n=j.due?dd(j.due,iso(new Date())):null,lt=n!=null&&n<0&&j.status!="Entregado";return `<div class="note" role="button" tabindex="0" data-a="job" data-v="${j.id}" style="background:${JTINT[j.status]}">${j.urgent?'<span class="nt" style="background:#24241F;color:#F6F2E9">Urgente</span>':""}<b>${esc(j.title)}</b><span class="nt">${j.type}</span>${j.client?`<span class="nt">${esc(cl(j.client).name)}</span>`:""}<span class="nt" style="${lt?"background:#E5B5A0":""}">${j.due?(lt?"Venció ":"Entrega ")+fd(j.due,{day:"numeric",month:"short"}):"Sin fecha"}</span><div class="prog" style="width:100%;margin:10px 0 4px"><i style="width:${prog(j)}%"></i></div><small>${prog(j)}% de avance</small>${jsel(j)}</div>`};
+const jnote=j=>{const n=j.due?dd(j.due,iso(new Date())):null,lt=n!=null&&n<0&&j.status!="Entregado";return `<div class="note" role="button" tabindex="0" data-a="job" data-v="${j.id}" style="background:${JTINT[j.status]}">${j.urgent?'<span class="nt" style="background:#24241F;color:#F6F2E9">Urgente</span>':""}<b>${esc(j.title)}</b><span class="nt">${j.type}</span>${j.client?`<span class="nt">${esc(cl(j.client).name)}</span>`:""}<span class="nt" style="${lt?"background:#EDBBD9":""}">${j.due?(lt?"Venció ":"Entrega ")+fd(j.due,{day:"numeric",month:"short"}):"Sin fecha"}</span><div class="prog" style="width:100%;margin:10px 0 4px"><i style="width:${prog(j)}%"></i></div><small>${prog(j)}% de avance</small>${jsel(j)}</div>`};
 function Jobs(){
  const t=iso(new Date()),F0=jobs().filter(j=>!U.jt||j.type==U.jt),A=F0.filter(j=>j.status!="Entregado"),du=(x,y)=>(x.due||"9").localeCompare(y.due||"9");
  const avg=A.length?Math.round(A.reduce((s,j)=>s+prog(j),0)/A.length):0;
  const urg=A.filter(j=>j.urgent||(j.due&&dd(j.due,t)<=3)).sort(du),sem=A.filter(j=>j.due&&dd(j.due,t)>=0&&dd(j.due,t)<=7).length,ven=A.filter(j=>j.due&&j.due<t).length;
  const byC=S.clients.map(c=>({c,L:A.filter(j=>j.client==c.id)})).filter(x=>x.L.length);
  return `<div class="dash"><div class="dmain">
- <div class="head"><div><h1>Clientes y trabajos</h1><div class="sub">${scope()}. Todo lo que tenés en marcha, con su avance.</div></div><button class="btn p" data-a="newjob">Nuevo trabajo</button></div>
+ <div class="head"><div><h1>Trabajos</h1><div class="sub">${scope()}. Todo lo que tenés en marcha, con su avance.</div></div><div class="bar"><button class="btn" data-a="newbrand">Nuevo cliente</button><button class="btn p" data-a="newjob">Nuevo trabajo</button></div></div>
  <section class="hero"><div><div class="sub">Avance general</div><h1>${avg}%</h1><div>${A.length} ${A.length==1?"trabajo activo":"trabajos activos"}</div><div class="prog"><i style="width:${avg}%"></i></div>
  <div class="bar"><span class="pill">${urg.length} ${urg.length==1?"urgente":"urgentes"}</span><span class="pill">${sem} ${sem==1?"entrega":"entregas"} esta semana</span><span class="pill">${ven} ${ven==1?"vencido":"vencidos"}</span></div></div></section>
  <div class="bar" style="margin:0 0 4px"><button class="pill ${U.jt?"":"on"}" data-a="jt" data-v="">Todos</button>${JT.map(x=>`<button class="pill ${U.jt==x?"on":""}" data-a="jt" data-v="${x}">${x}</button>`).join("")}</div>
@@ -404,32 +414,12 @@ function Jobs(){
  <h2>Por cliente</h2><div class="cgrid">${byC.map(({c,L})=>{const v=Math.round(L.reduce((s,j)=>s+prog(j),0)/L.length);return `<button class="cc" data-a="brand" data-v="${c.id}"><h3 style="display:flex;align-items:center;gap:10px">${logo(c,28)}${esc(c.name)}</h3><div class="sub" style="font-size:13px">${L.length} ${L.length==1?"trabajo activo":"trabajos activos"}</div><div class="prog" style="width:100%;margin:10px 0 4px"><i style="width:${v}%"></i></div><small>${v}% de avance</small></button>`}).join("")||'<div class="empty">Todavía no hay trabajos activos por cliente.</div>'}</div>
  <h2>Tablero</h2><div class="sb">${JS.map(x=>{const q=F0.filter(j=>j.status==x).sort(du);return `<div class="sc"><h3>${x}<span class="cnt" style="background:${JTINT[x]};border-radius:99px;padding:2px 10px">${q.length}</span></h3>${q.map(jnote).join("")||'<div class="sub" style="font-size:13px;padding:4px">Vacío</div>'}</div>`}).join("")}</div>
  </div><aside class="dside"><div class="fcard"><h3>Próximas entregas</h3><div class="tl">${TL(true).html}</div></div></aside></div>`}
-const gal=(c,key,label,ph,ct)=>`<div><div class="kl">${label}<label class="pill" style="cursor:pointer;background:#ffffffaa;color:#24241F">+ Agregar<input id="gal-${key}" type="file" accept="image/*" multiple hidden></label></div><div class="gg ${ct?"ct":""}">${(c[key]||[]).map((src,i)=>`<div class="gi"><img src="${src}" alt=""><button data-a="delimg" data-g="${key}" data-v="${i}" aria-label="Quitar">×</button></div>`).join("")||`<div style="font-size:13px;opacity:.65;grid-column:1/-1">${ph}</div>`}</div></div>`;
-function Marca(){
- if(U.client=="all")return `<div class="head"><div><h1>Marcas</h1><div class="sub">Abrí una marca para ver su portada, identidad y trabajos, o creá una nueva.</div></div></div>${Gal()}`;
- const c=cl(U.client),ft=c.font||{},J=(S.jobs||[]).filter(j=>j.client==c.id).sort((x,y)=>(x.due||"9").localeCompare(y.due||"9"));
- const inf=(k,l,ph)=>`<label>${l}<input data-bf="${k}" value="${esc(c[k]||"")}" placeholder="${ph||""}"></label>`;
- return `<div style="position:relative"><div class="cover" style="background-color:${c.tone};${c.cover?`background-image:url(${c.cover})`:""}"></div><div class="bar" style="position:absolute;right:12px;bottom:12px"><label class="pill" style="cursor:pointer">Cambiar portada<input id="cv-file" type="file" accept="image/*" hidden></label>${c.cover?'<button class="pill" data-a="nocover">Quitar</button>':""}</div></div>
- <div style="display:flex;gap:18px;align-items:flex-end;margin:-42px 0 18px 24px;flex-wrap:wrap"><span style="display:inline-flex;border:4px solid var(--bg);border-radius:30%">${logo(c,84)}</span><div style="padding-bottom:6px"><h1>${esc(c.name)}</h1></div></div>
- <div class="bar" style="margin-bottom:18px"><button class="pill" data-a="go" data-v="calendario">Calendario</button><button class="pill" data-a="go" data-v="feed">Feed</button><button class="pill" data-a="go" data-v="contenidos">Contenidos</button><button class="pill" data-a="go" data-v="trabajos">Trabajos</button></div>
- <div class="fcard"><h3>Información de la marca</h3><div class="fg" style="grid-template-columns:repeat(auto-fit,minmax(210px,1fr))"><label>Nombre<input id="b-name" value="${esc(c.name)}"></label><label>Color de la marca<input id="b-tone" type="color" value="${c.tone}" style="height:40px;padding:2px"></label>${inf("email","Correo","hola@marca.com")}${inf("phone","Celular","299 000 0000")}${inf("field","Rubro","Estética, neumáticos...")}${inf("city","Localidad","Neuquén")}${inf("work","Tipo de trabajo","Redes, branding, web...")}</div></div>
- <div class="kit">
- <div class="kr"><div><div class="kl">App icon<label class="pill" style="cursor:pointer;background:#ffffffaa">Cambiar<input id="ic-file" type="file" accept="image/*" hidden></label></div><div class="aic">${c.icon?`<img src="${c.icon}" alt="">`:"Sin ícono"}</div></div>
- <div><div class="kl">Logotipo<span><label class="pill" style="cursor:pointer;background:#ffffffaa">Cambiar logo<input id="lg-file" type="file" accept="image/*" hidden></label>${c.logo?' <button class="pill" data-a="nologo" style="background:#ffffffaa">Quitar</button>':""}</span></div>${c.logo?`<img src="${c.logo}" alt="Logotipo" style="max-height:120px;max-width:100%;object-fit:contain;display:block">`:'<div style="opacity:.65;font-size:13px">Subí el logo de la marca.</div>'}</div></div><hr>
- <div class="kr e"><div><div class="kl">Paleta de colores<span style="display:flex;gap:6px;align-items:center"><input id="pc-hex" type="color" value="#737957" style="width:34px;height:26px;padding:0;border:0;background:none"><button class="pill" data-a="addcol" style="background:#ffffffaa">+ Agregar</button></span></div><div class="sws">${(c.palette||[]).map((x,i)=>`<div class="swc"><i style="background:${x.hex}"></i>${x.hex.toUpperCase()}<button data-a="delcol" data-v="${i}" aria-label="Quitar color">×</button></div>`).join("")||'<div style="font-size:13px;opacity:.65">Agregá los colores de la marca.</div>'}</div></div>
- <div><div class="kl">Tipografía</div><div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap"><div class="aa" style="font-family:'${esc(ft.main||"")}',Georgia,serif">Aa</div><div class="fg" style="grid-template-columns:1fr;flex:1;min-width:180px"><label>Principal<input data-ft="main" value="${esc(ft.main||"")}" placeholder="SF Pro Rounded"></label><label>Pesos<input data-ft="weights" value="${esc(ft.weights||"")}" placeholder="Light, Regular, Medium"></label><label>Secundaria<input data-ft="second" value="${esc(ft.second||"")}" placeholder="Opcional"></label></div></div><div style="margin-top:10px;font-family:'${esc(ft.main||"")}',Georgia,serif;font-size:14px;opacity:.8;line-height:1.5">ABCDEFGHIJKLMNOPQRSTUVWXYZ<br>abcdefghijklmnopqrstuvwxyz<br>1234567890</div></div></div><hr>
- <div class="kr e">${gal(c,"patterns","Patrones y formas","Subí patrones, formas o texturas.")}${gal(c,"elements","Elementos de marca","Subí íconos o elementos gráficos.",1)}</div><hr>
- <div class="kr f">${gal(c,"apps","Aplicaciones y mockups","Subí mockups, papelería, fachadas o piezas aplicadas.")}</div></div>
- <h2>Manuales y recursos</h2>${(c.res||[]).map((r,i)=>`<div class="row" style="grid-template-columns:1fr auto"><a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.t)}</a><button class="pill" data-a="delres" data-v="${i}">Quitar</button></div>`).join("")||'<div class="empty">Todavía no hay recursos. Sumá el manual de marca, la carpeta de Drive o el Figma.</div>'}
- <div class="fg" style="max-width:620px;margin-top:14px"><label>Nombre<input id="r-t" placeholder="Manual de marca"></label><label>Enlace<input id="r-u" type="url" placeholder="https://..."></label></div><div class="acts"><button class="btn p" data-a="addres">Agregar recurso</button><span class="err" id="r-er"></span></div>
- <h2>Trabajos de la marca</h2>${J.map(jrow).join("")||'<div class="empty">Esta marca no tiene trabajos cargados.</div>'}
- <h2>Zona de peligro</h2><button class="btn d" data-a="delbrand" style="margin-left:0">Eliminar marca</button>`}
 function openJob(id){
  const n=!id,dlg=$("#dlg"),p=n?{id:"j"+Date.now().toString(36),title:"",client:U.client!="all"?U.client:"",type:"Branding",status:"Pendiente",due:"",link:"",notes:"",urgent:false,steps:TPL["Branding"].map(t=>({t,done:false}))}:JSON.parse(JSON.stringify(S.jobs.find(x=>x.id==id)));
  const steps=(p.steps||[]).map(x=>({...x})),lk2=/^https?:\/\//.test(p.link)?` <a href="${esc(p.link)}" target="_blank" rel="noopener">Abrir</a>`:"";
  dlg.innerHTML=`<h2 style="margin:0 0 16px">${n?"Nuevo trabajo":"Ficha de trabajo"}</h2><div class="fg">
  <label class="w">Título<input id="j-title" value="${esc(p.title)}" placeholder="Branding, web, obra, flyer..."></label>
- <label>Marca<select id="j-client"><option value="">Sin marca (personal)</option>${S.clients.map(c=>`<option value="${c.id}" ${c.id==p.client?"selected":""}>${esc(c.name)}</option>`).join("")}</select></label>
+ <label>Cliente<select id="j-client"><option value="">Sin cliente (personal)</option>${S.clients.map(c=>`<option value="${c.id}" ${c.id==p.client?"selected":""}>${esc(c.name)}</option>`).join("")}</select></label>
  <label>Tipo<select id="j-type">${optn(JT,p.type)}</select></label><label>Estado<select id="j-status">${optn(JS,p.status)}</select></label>
  <label>Fecha de entrega<input id="j-due" type="date" value="${p.due}"></label>
  <label class="w"><input id="j-urg" type="checkbox" ${p.urgent?"checked":""} style="display:inline;width:auto;margin:0 6px 0 0">Marcar como urgente</label>
@@ -463,10 +453,10 @@ function charges(M){const F=FIN(),R=[];
  F.plans.forEach(pl=>{if(pl.hist.some(x=>x.from<=M))R.push({k:"plan:"+pl.id+":"+M,client:pl.client,t:pl.name,type:"Mensual",amt:planAmt(pl,M),due:"",paid:!!(pl.paid||{})[M]})});
  F.items.forEach(it=>it.cuotas.forEach((c,i)=>{if(c.due.slice(0,7)==M)R.push({k:"item:"+it.id+":"+i,client:it.client,t:it.title+(it.cuotas.length>1?` (cuota ${i+1} de ${it.cuotas.length})`:""),type:it.type,amt:c.amount,due:c.due,paid:!!c.paid})}));
  return R.filter(mine).sort((a,b)=>a.due.localeCompare(b.due))}
-const donut=(a,b)=>{const t=a+b,C=2*Math.PI*70,v=t?a/t*C:0;return `<svg viewBox="0 0 180 180" width="190" height="190" role="img" aria-label="Cobrado ${money(a)} de ${money(t)}"><circle cx="90" cy="90" r="70" fill="none" stroke="${t?"#E6D98F":"#d8d2c3"}" stroke-width="26"/><circle cx="90" cy="90" r="70" fill="none" stroke="#3F5B45" stroke-width="26" stroke-dasharray="${v} ${C}" transform="rotate(-90 90 90)"/><text x="90" y="88" text-anchor="middle" font-size="28" font-family="Fraunces,Georgia,serif" fill="currentColor">${short(t)}</text><text x="90" y="108" text-anchor="middle" font-size="11" fill="currentColor" opacity=".6">total del mes</text></svg>`};
+const donut=(a,b)=>{const t=a+b,C=2*Math.PI*70,v=t?a/t*C:0;return `<svg viewBox="0 0 180 180" width="190" height="190" role="img" aria-label="Cobrado ${money(a)} de ${money(t)}"><circle cx="90" cy="90" r="70" fill="none" stroke="${t?"#F2D879":"#d8d2c3"}" stroke-width="26"/><circle cx="90" cy="90" r="70" fill="none" stroke="#3F5B45" stroke-width="26" stroke-dasharray="${v} ${C}" transform="rotate(-90 90 90)"/><text x="90" y="88" text-anchor="middle" font-size="28" font-family="Fraunces,Georgia,serif" fill="currentColor">${short(t)}</text><text x="90" y="108" text-anchor="middle" font-size="11" fill="currentColor" opacity=".6">total del mes</text></svg>`};
 function finAvisos(){const F=FIN(),t=new Date(),lim=add(t,14),td=iso(t);let o="";
- F.plans.filter(mine).forEach(pl=>{if(revDue(pl)<=lim)o+=`<button class="note" style="background:#F2D4D8" data-a="plan" data-v="${pl.id}"><b>Revisar valor: ${esc(pl.name)}</b><span class="nt">${esc(cl(pl.client).name)}</span><span class="nt">Hoy ${money(planAmt(pl,mk(t)))}</span></button>`});
- F.items.filter(mine).forEach(it=>it.cuotas.forEach((c,i)=>{if(!c.paid&&c.due<td)o+=`<button class="note" style="background:#E5B5A0" data-a="item" data-v="${it.id}"><b>Cobro vencido: ${esc(it.title)}</b><span class="nt">${money(c.amount)}</span><span class="nt">Cuota ${i+1} de ${it.cuotas.length}</span><small>${esc(cl(it.client).name)}</small></button>`}));
+ F.plans.filter(mine).forEach(pl=>{if(revDue(pl)<=lim)o+=`<button class="note" style="background:#EDBBD9" data-a="plan" data-v="${pl.id}"><b>Revisar valor: ${esc(pl.name)}</b><span class="nt">${esc(cl(pl.client).name)}</span><span class="nt">Hoy ${money(planAmt(pl,mk(t)))}</span></button>`});
+ F.items.filter(mine).forEach(it=>it.cuotas.forEach((c,i)=>{if(!c.paid&&c.due<td)o+=`<button class="note" style="background:#EDBBD9" data-a="item" data-v="${it.id}"><b>Cobro vencido: ${esc(it.title)}</b><span class="nt">${money(c.amount)}</span><span class="nt">Cuota ${i+1} de ${it.cuotas.length}</span><small>${esc(cl(it.client).name)}</small></button>`}));
  return o}
 const avisos2=()=>{const j=avisos(),f=finAvisos();return f?(j.includes('class="empty"')?f:f+j):j};
 function Fin(){
@@ -474,18 +464,18 @@ function Fin(){
  const paid=sum(R.filter(r=>r.paid)),pend=sum(R.filter(r=>!r.paid));
  const months=[...Array(12)].map((_,i)=>sum(charges(Y+"-"+String(i+1).padStart(2,"0")).filter(r=>r.paid))),yr=months.reduce((a,b)=>a+b,0),mx=Math.max(...months,1);
  const hrs=F.hours.filter(mine).sort((a,b)=>b.date.localeCompare(a.date)),hy=hrs.filter(x=>x.date.slice(0,4)==Y).reduce((a,x)=>a+x.h,0),hm=hrs.filter(x=>x.date.slice(0,7)==M).reduce((a,x)=>a+x.h,0);
- const plans=F.plans.filter(mine),items=F.items.filter(mine),pc=["#F2D4D8","#D9CDEB","#F1E6A6","#CFE3C8"],mn=M0.toLocaleDateString("es-AR",{month:"long",year:"numeric"});
+ const plans=F.plans.filter(mine),items=F.items.filter(mine),pc=["#EDBBD9","#BAC9EA","#F2D879","#CBD2AD"],mn=M0.toLocaleDateString("es-AR",{month:"long",year:"numeric"});
  const mi=["E","F","M","A","M","J","J","A","S","O","N","D"];
  return `<div class="head"><div><h1 style="text-transform:capitalize">${mn}</h1><div class="sub">Finanzas, ${scope()}</div></div><div class="bar"><button class="pill" data-a="fnav" data-v="-1">Anterior</button><button class="pill on" data-a="fnav" data-v="0">Este mes</button><button class="pill" data-a="fnav" data-v="1">Siguiente</button></div></div>
- <div class="f1"><div class="fcard"><h3>Cobros del mes</h3><div style="text-align:center">${donut(paid,pend)}</div><div class="sub" style="display:flex;justify-content:center;gap:16px;font-size:13px"><span><i class="dotc" style="background:#3F5B45"></i>Cobrado</span><span><i class="dotc" style="background:#E6D98F"></i>Por cobrar</span></div></div>
- <div><div class="stats4"><div class="sk" style="background:#CFE3C8"><span>Cobrado del mes</span><b>${money(paid)}</b></div><div class="sk" style="background:#F1E6A6"><span>Por cobrar</span><b>${money(pend)}</b></div><div class="sk" style="background:#D9CDEB"><span>Ingreso ${Y}</span><b>${money(yr)}</b></div><div class="sk" style="background:#F2D4D8"><span>Horas ${Y}</span><b>${hy.toLocaleString("es-AR")} h</b><span>${hy&&yr?money(yr/hy)+" por hora":"Cargá tus horas"}</span></div></div>
+ <div class="f1"><div class="fcard"><h3>Cobros del mes</h3><div style="text-align:center">${donut(paid,pend)}</div><div class="sub" style="display:flex;justify-content:center;gap:16px;font-size:13px"><span><i class="dotc" style="background:#3F5B45"></i>Cobrado</span><span><i class="dotc" style="background:#F2D879"></i>Por cobrar</span></div></div>
+ <div><div class="stats4"><div class="sk" style="background:#CBD2AD"><span>Cobrado del mes</span><b>${money(paid)}</b></div><div class="sk" style="background:#F2D879"><span>Por cobrar</span><b>${money(pend)}</b></div><div class="sk" style="background:#BAC9EA"><span>Ingreso ${Y}</span><b>${money(yr)}</b></div><div class="sk" style="background:#EDBBD9"><span>Horas ${Y}</span><b>${hy.toLocaleString("es-AR")} h</b><span>${hy&&yr?money(yr/hy)+" por hora":"Cargá tus horas"}</span></div></div>
  <div class="fcard"><h3>Ingresos ${Y}</h3><div class="bars">${months.map((v,i)=>`<div title="${money(v)}"><i style="height:${Math.round(v/mx*100)}%;${i==M0.getMonth()?"background:#737957":""}"></i>${mi[i]}</div>`).join("")}</div></div></div></div>
  <div class="fcard" style="padding:20px 20px 12px"><h3>Detalle del mes<span class="bar"><button class="pill" data-a="newplan">+ Plan mensual</button><button class="pill" data-a="newitem">+ Proyecto o extra</button></span></h3>
- <div class="ft"><div class="fr h"><span>Marca</span><span>Concepto</span><span>Tipo</span><span>Monto</span><span>Vence</span><span>Estado</span></div>
- ${R.map(r=>`<div class="fr"><span style="display:flex;align-items:center;gap:8px">${logo(cl(r.client),22)}${esc(cl(r.client).name)}</span><span>${esc(r.t)}</span><span>${r.type}</span><b style="font-weight:500">${money(r.amt)}</b><span>${r.due?fd(r.due,{day:"numeric",month:"short"}):"Mensual"}</span><select class="fp" data-k="${r.k}" style="background:${r.paid?"#CFE3C8":"#F1E6A6"}"><option ${r.paid?"selected":""}>Pagado</option><option ${r.paid?"":"selected"}>Pendiente</option></select></div>`).join("")||'<div class="empty" style="padding:18px 4px">No hay cobros este mes. Creá un plan mensual o un proyecto.</div>'}</div></div>
- <div class="f2"><div class="fcard"><h3>Planes mensuales</h3>${plans.map(pl=>{const d=revDue(pl),due=d<=add(new Date(),14);return `<div class="hl" style="grid-template-columns:30px 1fr auto auto"><span>${logo(cl(pl.client),26)}</span><span>${esc(pl.name)}<small style="display:block;color:var(--muted)">${esc(cl(pl.client).name)}, ${hs(pl).map(x=>money(x.amount)).join(" → ")}</small></span><span class="pill" style="background:${due?"#F2D4D8":"var(--surf)"};color:#24241F">${due?"Revisar valor":"Revisión "+mes(d).slice(0,3)}</span><button class="pill" data-a="plan" data-v="${pl.id}">Editar</button></div>`}).join("")||'<div class="empty">Todavía no hay planes mensuales, como redes sociales con su valor por mes.</div>'}</div>
+ <div class="ft"><div class="fr h"><span>Cliente</span><span>Concepto</span><span>Tipo</span><span>Monto</span><span>Vence</span><span>Estado</span></div>
+ ${R.map(r=>`<div class="fr"><span style="display:flex;align-items:center;gap:8px">${logo(cl(r.client),22)}${esc(cl(r.client).name)}</span><span>${esc(r.t)}</span><span>${r.type}</span><b style="font-weight:500">${money(r.amt)}</b><span>${r.due?fd(r.due,{day:"numeric",month:"short"}):"Mensual"}</span><select class="fp" data-k="${r.k}" style="background:${r.paid?"#CBD2AD":"#F2D879"}"><option ${r.paid?"selected":""}>Pagado</option><option ${r.paid?"":"selected"}>Pendiente</option></select></div>`).join("")||'<div class="empty" style="padding:18px 4px">No hay cobros este mes. Creá un plan mensual o un proyecto.</div>'}</div></div>
+ <div class="f2"><div class="fcard"><h3>Planes mensuales</h3>${plans.map(pl=>{const d=revDue(pl),due=d<=add(new Date(),14);return `<div class="hl" style="grid-template-columns:30px 1fr auto auto"><span>${logo(cl(pl.client),26)}</span><span>${esc(pl.name)}<small style="display:block;color:var(--muted)">${esc(cl(pl.client).name)}, ${hs(pl).map(x=>money(x.amount)).join(" → ")}</small></span><span class="pill" style="background:${due?"#EDBBD9":"var(--surf)"};color:#24241F">${due?"Revisar valor":"Revisión "+mes(d).slice(0,3)}</span><button class="pill" data-a="plan" data-v="${pl.id}">Editar</button></div>`}).join("")||'<div class="empty">Todavía no hay planes mensuales, como redes sociales con su valor por mes.</div>'}</div>
  <div class="fcard"><h3>Horas trabajadas<span class="sub" style="font-size:13px;font-family:Instrument Sans,sans-serif">${hm.toLocaleString("es-AR")} h este mes</span></h3>
- <div class="fg" style="grid-template-columns:1fr 1fr"><label>Fecha<input id="h-d" type="date" value="${iso(new Date())}"></label><label>Horas<input id="h-h" type="number" step="0.25" min="0"></label><label>Marca<select id="h-c"><option value="">Sin marca</option>${S.clients.map(c=>`<option value="${c.id}" ${c.id==U.client?"selected":""}>${esc(c.name)}</option>`).join("")}</select></label><label>Detalle<input id="h-n" placeholder="Diseño de flyer"></label></div>
+ <div class="fg" style="grid-template-columns:1fr 1fr"><label>Fecha<input id="h-d" type="date" value="${iso(new Date())}"></label><label>Horas<input id="h-h" type="number" step="0.25" min="0"></label><label>Cliente<select id="h-c"><option value="">Sin cliente</option>${S.clients.map(c=>`<option value="${c.id}" ${c.id==U.client?"selected":""}>${esc(c.name)}</option>`).join("")}</select></label><label>Detalle<input id="h-n" placeholder="Diseño de flyer"></label></div>
  <div class="acts"><button class="btn p" data-a="addh">Agregar horas</button><span class="err" id="h-er"></span></div>
  ${hrs.slice(0,6).map(x=>`<div class="hl"><span>${fd(x.date,{day:"numeric",month:"short"})}</span><span>${x.client?esc(cl(x.client).name)+", ":""}${esc(x.note||"")}</span><b style="font-weight:500">${x.h} h</b><button class="pill" data-a="delh" data-v="${x.id}" aria-label="Quitar">×</button></div>`).join("")}</div></div>
  <h2>Proyectos y extras</h2><div class="notes">${items.map((it,k)=>{const t=it.cuotas.length,d=it.cuotas.filter(c=>c.paid).length,tot=sum2(it.cuotas),got=sum2(it.cuotas.filter(c=>c.paid));return `<button class="note" style="background:${pc[k%4]}" data-a="item" data-v="${it.id}"><b>${esc(it.title)}</b><span class="nt">${esc(cl(it.client).name)}</span><span class="nt">${it.type}</span><div style="margin-top:8px;font:400 22px Fraunces,Georgia,serif">${money(tot)}</div><div class="prog" style="width:100%;margin:8px 0 4px"><i style="width:${tot?Math.round(got/tot*100):0}%"></i></div><small>${d} de ${t} cuotas cobradas, ${money(got)}</small></button>`}).join("")||'<div class="empty">Sin proyectos todavía. Cargá un branding, una web, una obra o un extra, con su total y sus cuotas.</div>'}</div>`;
@@ -493,7 +483,7 @@ function Fin(){
 const sum2=a=>a.reduce((x,c)=>x+c.amount,0);
 function openPlan(id){const F=FIN(),n=!id,dlg=$("#dlg"),pl=n?{id:"f"+Date.now().toString(36),client:U.client!="all"?U.client:S.clients[0].id,name:"Redes sociales",hist:[],every:3}:JSON.parse(JSON.stringify(F.plans.find(x=>x.id==id))),cur=n?"":planAmt(pl,mk(new Date()))||hs(pl).slice(-1)[0].amount;
  dlg.innerHTML=`<h2 style="margin:0 0 16px">${n?"Nuevo plan mensual":"Plan mensual"}</h2><div class="fg">
- <label>Marca<select id="p-client">${S.clients.map(c=>`<option value="${c.id}" ${c.id==pl.client?"selected":""}>${esc(c.name)}</option>`).join("")}</select></label>
+ <label>Cliente<select id="p-client">${S.clients.map(c=>`<option value="${c.id}" ${c.id==pl.client?"selected":""}>${esc(c.name)}</option>`).join("")}</select></label>
  <label>Servicio<input id="p-name" value="${esc(pl.name)}"></label>
  <label>Valor por mes<input id="p-amt" type="number" value="${cur}"></label>
  <label>Vigente desde<input id="p-from" type="date" value="${iso(new Date())}"></label>
@@ -510,7 +500,7 @@ function openPlan(id){const F=FIN(),n=!id,dlg=$("#dlg"),pl=n?{id:"f"+Date.now().
 function openItem(id){const F=FIN(),n=!id,dlg=$("#dlg"),it=n?{id:"i"+Date.now().toString(36),client:U.client!="all"?U.client:S.clients[0].id,title:"",type:"Branding",cuotas:[]}:JSON.parse(JSON.stringify(F.items.find(x=>x.id==id)));
  dlg.innerHTML=`<h2 style="margin:0 0 16px">${n?"Nuevo proyecto o extra":"Proyecto o extra"}</h2><div class="fg">
  <label class="w">Título<input id="i-title" value="${esc(it.title)}" placeholder="Branding completo, flyer extra..."></label>
- <label>Marca<select id="i-client">${S.clients.map(c=>`<option value="${c.id}" ${c.id==it.client?"selected":""}>${esc(c.name)}</option>`).join("")}</select></label>
+ <label>Cliente<select id="i-client">${S.clients.map(c=>`<option value="${c.id}" ${c.id==it.client?"selected":""}>${esc(c.name)}</option>`).join("")}</select></label>
  <label>Tipo<select id="i-type">${optn(FT,it.type)}</select></label>
  <label>Total<input id="i-total" type="number" value="${sum2(it.cuotas)||""}"></label>
  <label>Cantidad de cuotas<select id="i-n">${[1,2,3,4,5,6].map(x=>`<option ${x==(it.cuotas.length||1)?"selected":""}>${x}</option>`).join("")}</select></label>
@@ -529,7 +519,7 @@ function openItem(id){const F=FIN(),n=!id,dlg=$("#dlg"),it=n?{id:"i"+Date.now().
   F.items=n?F.items.concat(it):F.items.map(x=>x.id==it.id?it:x);save();dlg.close();render()};
  const dl=$("#dl");if(dl)dl.onclick=()=>{if(dl.dataset.s){F.items=F.items.filter(x=>x.id!=it.id);save();dlg.close();render()}else{dl.dataset.s=1;dl.textContent="Confirmar eliminación"}};
  dlg.showModal()}
-const V={panel:Panel,calendario:Cal,feed:Feed,contenidos:List,trabajos:Jobs,finanzas:Fin,marca:Marca};
+const V={panel:Panel,calendario:Cal,feed:Feed,contenidos:List,trabajos:Jobs,finanzas:Fin};
 const view=()=>{const h=location.hash.slice(1);return V[h]?h:"panel"};
 function render(){Side();$("#main").innerHTML=V[view()]();if(U.focus){U.focus=0;const i=$("#b-name");if(i){i.focus();i.select()}}}
 
@@ -540,7 +530,7 @@ function openPost(id,d){
  const lk=u=>/^https?:\/\//.test(u)?` <a href="${esc(u)}" target="_blank" rel="noopener">Abrir</a>`:"";
  dlg.innerHTML=`<h2 style="margin:0 0 16px">${n?"Nuevo contenido":"Ficha de contenido"}</h2><div class="fg">
  <label class="w">Título<input id="f-title" value="${esc(p.title)}"></label>
- <label>Marca<select id="f-client">${S.clients.map(c=>`<option value="${c.id}" ${c.id==p.client?"selected":""}>${esc(c.name)}</option>`).join("")}</select></label>
+ <label>Cliente<select id="f-client">${S.clients.map(c=>`<option value="${c.id}" ${c.id==p.client?"selected":""}>${esc(c.name)}</option>`).join("")}</select></label>
  <label>Estado<select id="f-status">${opt(ST,p.status)}</select></label>
  <label>Fecha<input id="f-date" type="date" value="${p.date}"></label><label>Hora<input id="f-time" type="time" value="${p.time}"></label>
  <label>Red social<select id="f-network">${opt(NW,p.network)}</select></label><label>Formato<select id="f-format">${opt(FM,p.format)}</select></label>
@@ -564,8 +554,8 @@ document.addEventListener("click",e=>{
  if(e.target.closest("select"))return;const t=e.target.closest("[data-a]");if(!t)return;const a=t.dataset.a,v=t.dataset.v;
  if(a=="go")location.hash=v;
  else if(a=="logout"){flush().then(()=>sb.auth.signOut()).then(()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()})}
- else if(a=="cl"){U.client=v;render()}
- else if(a=="brand"){U.client=v;location.hash="marca";render()}
+ else if(a=="cl"){U.client=v;U.sel=null;if(view()=="marca")location.hash="panel";render()}
+ else if(a=="brand"){U.client=v;U.sel=null;location.hash="panel";render()}
  else if(a=="open")openPost(v);
  else if(a=="new")openPost(null,t.dataset.d);
  else if(a=="mode"){U.mode=v;render()}
@@ -591,10 +581,10 @@ document.addEventListener("click",e=>{
  else if(a=="delres"){const c=S.clients.find(x=>x.id==U.client);c.res.splice(+v,1);save();render()}
  else if(a=="nologo"){const c=S.clients.find(x=>x.id==U.client);delete c.logo;save();render()}
  else if(a=="nocover"){const c=S.clients.find(x=>x.id==U.client);delete c.cover;save();render()}
- else if(a=="newbrand"){const c={id:"c"+Date.now().toString(36),name:"Nueva marca",tone:["#737957","#8C7B5E","#4A4F3A","#A39274","#3A3A33"][S.clients.length%5]};S.clients.push(c);U.client=c.id;U.focus=1;save();location.hash="marca";render()}
+ else if(a=="newbrand"){const c={id:"c"+Date.now().toString(36),name:"Nuevo cliente",tone:["#737957","#8C7B5E","#4A4F3A","#A39274","#3A3A33"][S.clients.length%5]};S.clients.push(c);U.client=c.id;U.focus=1;save();location.hash="panel";render()}
  else if(a=="delbrand"){const c=cl(U.client),np=S.posts.filter(p=>p.client==c.id).length,nj=(S.jobs||[]).filter(j=>j.client==c.id).length;
   if(!t.dataset.s){t.dataset.s=1;t.textContent=`Confirmar: eliminar ${c.name}, ${np} contenidos y ${nj} trabajos`;return}
-  S.clients=S.clients.filter(x=>x.id!=c.id);S.posts=S.posts.filter(p=>p.client!=c.id);S.jobs=(S.jobs||[]).filter(j=>j.client!=c.id);U.client="all";save();location.hash="marca";render()}
+  S.clients=S.clients.filter(x=>x.id!=c.id);S.posts=S.posts.filter(p=>p.client!=c.id);S.jobs=(S.jobs||[]).filter(j=>j.client!=c.id);U.client="all";save();location.hash="panel";render()}
  else if(a=="nav"){const c=U.cur,k=+v;U.cur=!k?new Date():U.mode=="week"?add(c,7*k):new Date(c.getFullYear(),c.getMonth()+k,1);render()}
 });
 let drag=null;
